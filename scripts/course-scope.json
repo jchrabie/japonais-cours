@@ -1,0 +1,17 @@
+{
+  "_doc": "Périmètre grammatical cumulé. functionWordsByCourse : mots-outils / terminaisons introduits À CE cours (un cours N peut utiliser ceux des cours ≤ N). properNames : prénoms et personnages autorisés dans les phrases (hors glossaire).",
+  "properNames": [
+    "たなか", "ゆき", "まーく", "さくら", "ねずこ", "ドラえもん", "はち", "みか", "ごくう", "みな",
+    "さすけ", "なると", "るふぃ", "かかし", "ごん", "えどわーど", "きるあ", "こなん",
+    "キルア", "コナン", "ルフィ", "ゴン", "カカシ", "サンジ", "ゾロ", "いのすけ", "たんじろう",
+    "ごじょう", "いたどり", "じらいや", "けん", "あき", "はな", "たろう", "りく", "えみ", "ゆみ"
+  ],
+  "functionWordsByCourse": {
+    "1": ["は", "です", "か", "じゃありません", "ではありません", "この", "さん", "ちゃん", "の", "に"],
+    "2": ["が", "を", "じゃない", "ではない", "だ"],
+    "4": ["へ"],
+    "5": ["その", "あの", "どの", "ぐらい", "まで"],
+    "7": ["で"],
+    "8": []
+  }
+}
