@@ -142,6 +142,7 @@
     $("qwg-translation").textContent = item.fr;
     $("qwg-sentence").textContent = (mode() === "kanji" ? item.kanji : item.kana).replace("___", "＿＿＿");
     $("qwg-feedback").textContent = "";
+    window.JAPONAIS_AUDIO?.unbind($("qwg-feedback"));
     $("qwg-feedback").className = "qwg-feedback";
     $("qwg-next").hidden = true;
     $("qwg-skip").hidden = false;
@@ -191,6 +192,7 @@
     feedback.textContent = correct
       ? `Bonne réponse ! ${item.explanation}`
       : `Pas tout à fait. La bonne réponse est ${item.answer}. ${item.explanation}`;
+    window.JAPONAIS_AUDIO?.bind(feedback, item.kana.replace("___", item.answer), { label: "Écouter la phrase", lang: false });
     $("qwg-skip").hidden = true;
     $("qwg-next").hidden = false;
     $("qwg-next").textContent = index === queue.length - 1 ? "Voir mon bilan →" : "Question suivante →";

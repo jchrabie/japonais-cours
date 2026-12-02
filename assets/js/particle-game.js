@@ -83,7 +83,7 @@
     $("progress-fill").style.width = `${(index / queue.length) * 100}%`;
     $("course-label").textContent = `Cours ${current.course}`;
     $("translation").textContent = current.fr;
-    $("feedback").textContent = ""; $("feedback").className = "particle-feedback";
+    $("feedback").textContent = ""; $("feedback").className = "particle-feedback"; window.JAPONAIS_AUDIO?.unbind($("feedback"));
     $("next-question").hidden = true; $("check-answer").hidden = true;
     const sentence = $("sentence"); sentence.replaceChildren();
     let slotIndex = 0;
@@ -153,6 +153,7 @@
       score++;
       results.push({ item: current, correct: true, given: current.answers.map((_, i) => filled.get(i)?.value || "—") });
       $("feedback").textContent = "Bravo ! Toutes les particules sont bien placées.";
+      { let slot = 0; window.JAPONAIS_AUDIO?.bind($("feedback"), current.kana.map((part) => part === null ? current.answers[slot++] : part).join(""), { label: "Écouter la phrase", lang: false }); }
       $("check-answer").hidden = true;
       $("next-question").hidden = false;
       $("particle-bank").querySelectorAll(".particle-chip").forEach((chip) => chip.draggable = false);

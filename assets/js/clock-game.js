@@ -105,6 +105,7 @@
     state.locked=true;if(state.attempts.get(key)===1)state.firstTry++;state.answered.add(key);
     $("clockChoices").querySelectorAll("button").forEach(x=>{x.disabled=true;if(x.querySelector(".kanji-qcm-label").textContent===shown(state.current))x.classList.add("is-correct");});
     const q=state.current;
+    window.JAPONAIS_AUDIO?.speak(q.kanji);
     $("clockMessage").textContent=`Bonne réponse ! ${q.kanji} · ${q.romaji}. ${q.m===30?"半 (はん) signifie « et demie ».":q.m===0?"時 (じ) indique l'heure.":"Attention aux prononciations particulières des minutes."}`;
     $("clockMessage").className="message good";
     window.setTimeout(()=>{state.index++;show();},950);

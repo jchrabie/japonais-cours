@@ -2849,6 +2849,7 @@
 
     if (mode === "fr-ja") {
       $("promptText").textContent = question.french;
+      window.JAPONAIS_AUDIO?.unbind($("promptText")); $("promptText").removeAttribute("lang");
       $("promptHelp").textContent =
         "Choisis la phrase japonaise correcte parmi les quatre propositions. Les formes polies et familières alternent automatiquement.";
       renderSentenceChoices(question);
@@ -2857,6 +2858,7 @@
         displayScript,
         questionRegister
       );
+      window.JAPONAIS_AUDIO?.bind($("promptText"), question.japanese("kana", questionRegister));
       $("promptHelp").textContent =
         "Choisis la traduction française qui correspond à cette phrase.";
       renderSentenceChoices(question);
@@ -2896,6 +2898,7 @@
         ? "Japonais → français"
         : "Français → japonais";
     $("feedback").textContent = "";
+    window.JAPONAIS_AUDIO?.unbind($("feedback"));
     $("feedback").className = "message";
     $("nextButton").hidden = true;
     $("skipButton").hidden = false;
@@ -2920,6 +2923,7 @@
       script: displayScript,
     });
     $("feedback").textContent = message;
+    if (mode === "fr-ja") window.JAPONAIS_AUDIO?.bind($("feedback"), question.japanese("kana", questionRegister), { label: "Écouter la phrase", lang: false });
     $("feedback").className = `message ${correct ? "good" : "bad"}`;
     $("nextButton").hidden = false;
     $("skipButton").hidden = true;

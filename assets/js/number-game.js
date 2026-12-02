@@ -402,6 +402,8 @@ function showNumberQuestion() {
     numberCurrent.direction === "toJ"
       ? numberCurrent.n.toLocaleString("fr-FR").replace(/ /g, " ")
       : numberCurrent.kanji;
+  if (numberCurrent.direction === "toJ") { window.JAPONAIS_AUDIO?.unbind(document.getElementById("numberPrompt")); document.getElementById("numberPrompt").removeAttribute("lang"); }
+  else window.JAPONAIS_AUDIO?.bind(document.getElementById("numberPrompt"), numberCurrent.hira);
   document.getElementById("numberHint").textContent =
     numberCurrent.direction === "toJ"
       ? "Écris ce nombre en kanji japonais ou en hiragana."
@@ -455,6 +457,7 @@ function validateNumberAnswer() {
     }
     m.textContent = `Bien joué ! ${numberCurrent.n} = ${numberCurrent.kanji} (${numberCurrent.hira}).`;
     m.className = "message good";
+    window.JAPONAIS_AUDIO?.speak(numberCurrent.hira);
     input.disabled = true;
     document.querySelector(
       '#numberAnswerForm button[type="submit"]'

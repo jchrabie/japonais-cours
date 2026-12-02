@@ -28,3 +28,11 @@ Les pages `cours1.html` à `cours8.html` sont conservées dans le projet local. 
 ## Propriété
 
 Manabi no Michi est la propriété de Kanaeru. Toute reproduction, copie ou duplication non autorisée, totale ou partielle, est interdite.
+
+## Audio
+
+Un bouton 🔊 lit à voix haute les textes japonais (glossaires, jeux de vocabulaire, de grammaire, de particules, ある / いる, mots interrogatifs, kana, nombres et heures). Il utilise la synthèse vocale du navigateur (Web Speech API, `assets/js/audio.js`) : aucune dépendance, aucun enregistrement.
+
+- La lecture est un peu ralentie (0,85) et privilégie une voix japonaise installée sur l'appareil (Kyoko sous macOS). Sans voix japonaise, les boutons sont masqués.
+- Avec certains navigateurs (ex. voix « Google 日本語 » de Chrome), la voix peut être traitée par un service distant : seul le texte japonais du cours est alors transmis, jamais de donnée personnelle.
+- Dans les jeux, la bonne réponse est prononcée après validation ; les kanji isolés ne sont pas lus (lecture ambiguë hors contexte).

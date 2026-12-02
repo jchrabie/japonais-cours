@@ -1,0 +1,23 @@
+/* Bouton « écouter » du lecteur audio japonais (assets/js/audio.js). */
+.speak-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  margin-inline-start: .4rem;
+  padding: 0 .5rem;
+  border: 1px solid var(--line, #e0e8ee);
+  border-radius: 999px;
+  background: var(--paper, #fff);
+  color: var(--ink, #293b34);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1;
+  vertical-align: middle;
+  cursor: pointer;
+}
+.speak-btn:hover { background: var(--soft, #e5f6f4); }
+.speak-btn:focus-visible { outline: 3px solid var(--violet, #8978c6); outline-offset: 2px; }
+.speak-btn[hidden] { display: none; }
+td .speak-btn { min-width: 1.9rem; min-height: 1.9rem; }

@@ -546,6 +546,8 @@
     const prompt = $("promptText");
     prompt.textContent = displayPrompt(entry);
     prompt.classList.toggle("is-translation", direction === "fr-ja");
+    if (direction === "ja-fr") window.JAPONAIS_AUDIO?.bind(prompt, entriesForQuestion(entry).map((item) => item.kana).join("、"));
+    else { window.JAPONAIS_AUDIO?.unbind(prompt); prompt.removeAttribute("lang"); }
     const answerWrap = document.querySelector(".vocab-answer-wrap");
     if (answerWrap) answerWrap.style.display = "none";
     $("answerInput").required = false;
@@ -602,6 +604,8 @@
         ? "Très bien ! Bonne réponse du premier coup."
         : "Bonne réponse ! Ce mot sera gardé dans la liste de révision car il a demandé plusieurs tentatives.";
       $("feedback").className = "vocab-message good";
+      // Français → japonais : la bonne réponse est prononcée.
+      if (direction === "fr-ja") window.JAPONAIS_AUDIO?.speak(entriesForQuestion(sessionDeck[currentIndex]).map((item) => item.kana).join("、"));
       const container = createChoiceArea();
       for (const button of container.querySelectorAll("button")) {
         button.disabled = true;
@@ -720,6 +724,7 @@
       word.className = "result-word";
       const japanese = document.createElement("strong");
       japanese.textContent = displayPrompt(item);
+      window.JAPONAIS_AUDIO?.bind(japanese, entriesForQuestion(item).map((entry) => entry.kana).join("、"));
       const reading = document.createElement("span");
       reading.className = "muted";
       reading.textContent = entriesForQuestion(item)

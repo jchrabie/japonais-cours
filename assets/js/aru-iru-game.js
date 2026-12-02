@@ -23,7 +23,7 @@ function render(){
  $("aruFrench").textContent=q.fr;
  const sentence=mode==="kanji"?q.kanji:mode==="romaji"?q.romaji:q.kana;
  $("aruSentence").textContent=sentence;
- $("aruFeedback").textContent="";$("aruNext").hidden=true;
+ $("aruFeedback").textContent="";window.JAPONAIS_AUDIO?.unbind($("aruFeedback"));$("aruNext").hidden=true;
  const correct=form==="plain"?q.n:q.p;
  const choices=shuffle([correct,...(correct==="あります"?["います","ありません","いません"]:correct==="います"?["あります","いません","ありません"]:correct==="ある"?["いる","ない","いない"]:["ある","いる","いない"])]);
  const root=$("aruChoices");root.replaceChildren();
@@ -34,7 +34,7 @@ function answer(choice,button,correct,q){
  if(choice!==correct){button.classList.add("is-wrong");button.disabled=true;$("aruFeedback").textContent="Pas tout à fait. Essaie encore.";return}
  locked=true;score++;button.classList.add("is-correct");
  $("aruChoices").querySelectorAll("button").forEach(b=>{if(b!==button)b.disabled=true});
- $("aruFeedback").textContent="Bonne réponse ! "+q.why;$("aruNext").hidden=false;
+ $("aruFeedback").textContent="Bonne réponse ! "+q.why;window.JAPONAIS_AUDIO?.bind($("aruFeedback"),q.kana.replace("___",correct),{label:"Écouter la phrase",lang:false});$("aruNext").hidden=false;
 }
 function start(){window.JAPONAIS_GAME_TIMER?.start();mode=$("aruMode").value;form=$("aruForm").value;deck=shuffle(questions).slice(0,$("aruCount").value==="all"?questions.length:10);index=0;score=0;$("aruSetup").hidden=true;$("aruResults").hidden=true;$("aruSession").hidden=false;render()}
 $("aruStart").addEventListener("click",start);$("aruNext").addEventListener("click",()=>{index++;render()});$("aruReplay").addEventListener("click",()=>{$("aruSetup").hidden=false;$("aruResults").hidden=true});

@@ -90,6 +90,8 @@
           if (column === "kanji") cell.className = "jp";
           if (column === "course" && !row.dataset.courseIds) cell.className = "course-unassigned";
           cell.textContent = cellValue(entry, column);
+          if (column === "kanji") cell.lang = "ja";
+          if (column === "kana") window.JAPONAIS_AUDIO?.bind(cell, entry.kana, { inside: true });
           row.appendChild(cell);
         }
         fragment.appendChild(row);
