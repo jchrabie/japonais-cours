@@ -140,7 +140,11 @@ for (const p of mine) {
 
 /* ---------- 4. Intégration ---------- */
 if (!catalog.courses.some((c) => c.id === courseId)) fail(`Catalogue : le cours ${courseId} n'est pas déclaré dans course-catalog.js.`);
-if (!fs.existsSync(path.join(root, `cours${courseId}.html`))) fail(`Page cours${courseId}.html introuvable.`);
+if (!fs.existsSync(path.join(root, `cours${courseId}.html`))) {
+  // Les pages de cours sont locales (gitignorées) : sur un clone propre, leur absence n'est qu'un avertissement.
+  if (read(".gitignore").split("\n").includes(`/cours${courseId}.html`)) warnings.push(`Page cours${courseId}.html absente (locale, gitignorée) : non vérifiée.`);
+  else fail(`Page cours${courseId}.html introuvable.`);
+}
 else if (!read(`cours${courseId}.html`).includes(`data-page="cours${courseId}"`)) fail(`cours${courseId}.html : attribut data-page="cours${courseId}" manquant.`);
 const assigned = Object.entries(catalog.vocabularyCourses).filter(([, c]) => c.includes(courseId)).map(([id]) => id);
 if (!assigned.length) fail(`Catalogue : aucun mot rattaché au cours ${courseId} (addCourses).`);

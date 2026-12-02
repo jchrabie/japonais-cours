@@ -23,7 +23,7 @@ La navigation principale reprend ces quatre catégories sur toutes les pages. Le
 
 ## Cours locaux
 
-Les pages `cours1.html` à `cours5.html` sont conservées dans le projet local. Elles sont listées dans `.gitignore` et ne sont donc pas destinées à être publiées dans le dépôt.
+Les pages `cours1.html` à `cours8.html` sont conservées dans le projet local. Elles sont listées dans `.gitignore` et ne sont donc pas destinées à être publiées dans le dépôt.
 
 ## Propriété
 
