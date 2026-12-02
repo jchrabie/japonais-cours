@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /*
  * Vérifie qu'un cours est correctement intégré au site.
- * Usage : node scripts/check-course.mjs <numéro> [--warn-only]
+ * Usage : node scripts/check-course.mjs <numéro> [--warn-only] [--any-course] [--any-course]
  * Aucune dépendance : Node ≥ 18 uniquement.
  *
  * Contrôles :
@@ -22,7 +22,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const courseId = Number(args.find((a) => /^\d+$/.test(a)));
 const warnOnly = args.includes("--warn-only");
-if (!courseId) { console.error("Usage : node scripts/check-course.mjs <numéro> [--warn-only]"); process.exit(2); }
+const anyCourse = args.includes("--any-course"); // audit : ignore le rattachement aux cours (distingue « mot absent du glossaire » de « mot non rattaché »)
+if (!courseId) { console.error("Usage : node scripts/check-course.mjs <numéro> [--warn-only] [--any-course]"); process.exit(2); }
 
 const MIN_PHRASES = 50;
 const MIN_DICE = 0.3; // proximité minimale (mots communs) entre fausse et bonne réponse
@@ -62,7 +63,7 @@ for (const p of mine) {
 
 /* ---------- 2. Périmètre : vocabulaire + mots-outils ---------- */
 const kanaOnly = (s) => String(s || "").split(/[\/／・、,\s]+/).filter(Boolean);
-const upTo = (id) => (catalog.coursesForVocabulary(id) || []).some((c) => c <= courseId);
+const upTo = (id) => anyCourse || (catalog.coursesForVocabulary(id) || []).some((c) => c <= courseId);
 const units = new Set();
 const addUnit = (u) => { if (u) units.add(u); };
 const godanA = { う: "わ", く: "か", ぐ: "が", す: "さ", つ: "た", ぬ: "な", ぶ: "ば", む: "ま", る: "ら" };
