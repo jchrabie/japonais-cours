@@ -31,8 +31,8 @@
   {
     "id": "PB1103",
     "fr": "Marc est français.",
-    "romaji": "Māku-san wa Furansujin desu.",
-    "kana": "まーくさんはふらんすじんです。",
+    "romaji": "Maaku-san wa Furansujin desu.",
+    "kana": "マークさんはフランスじんです。",
     "kanji": "マークさんはフランス人です。",
     "course": 1,
     "wrongAnswers": [
@@ -304,7 +304,7 @@
   {
     "id": "PB2204",
     "fr": "Nezuko n’aime pas le café.",
-    "romaji": "Nezuko-chan wa kōhī ga suki ja arimasen.",
+    "romaji": "Nezuko-chan wa koohii ga suki ja arimasen.",
     "kana": "ねずこちゃんはコーヒーがすきじゃありません。",
     "kanji": "ねずこちゃんはコーヒーが好きじゃありません。",
     "course": 2,
@@ -371,18 +371,18 @@
     "fr": "Je mange des sushis.",
     "romaji": "Watashi wa sushi o tabemasu.",
     "kana": "わたしはすしをたべます。",
-    "kanji": "私はすしを食べます。",
+    "kanji": "私は寿司を食べます。",
     "course": 2,
     "wrongAnswers": [
       "Naruto mange des ramens.",
       "Sakura mange des légumes.",
-      "Traduction proche mais incorrecte 1 : Je mange des sushis."
+      "Je mange du poisson."
     ]
   },
   {
     "id": "PB2210",
     "fr": "Tanaka boit du café.",
-    "romaji": "Tanaka-san wa kōhī o nomimasu.",
+    "romaji": "Tanaka-san wa koohii o nomimasu.",
     "kana": "たなかさんはコーヒーをのみます。",
     "kanji": "田中さんはコーヒーを飲みます。",
     "course": 2,
@@ -784,15 +784,15 @@
   },
   {
     "id": "PB401",
-    "fr": "Naruto mange des ramens.",
-    "romaji": "Naruto wa raamen o tabemasu.",
-    "kana": "なるとはラーメンをたべます。",
-    "kanji": "ナルトはラーメンを食べます。",
+    "fr": "Sakura boit de l'eau.",
+    "romaji": "Sakura wa mizu o nomimasu.",
+    "kana": "さくらはみずをのみます。",
+    "kanji": "サクラは水を飲みます。",
     "course": 4,
     "wrongAnswers": [
-      "Naruto a des ramens.",
-      "Sakura mange des légumes.",
-      "Je mange des sushis."
+      "Sakura boit du thé.",
+      "Sakura ne boit pas d'eau.",
+      "Naruto boit de l'eau."
     ]
   },
   {
@@ -1104,7 +1104,7 @@
     "wrongAnswers": [
       "Ce livre est intéressant.",
       "Quel magasin est le tien ?",
-      "Traduction proche mais incorrecte 1 : Quel livre est-ce ?"
+      "De qui est ce livre ?"
     ]
   },
   {
@@ -1112,7 +1112,7 @@
     "fr": "Quel magasin est le tien ?",
     "romaji": "Anata no mise wa dono mise desu ka.",
     "kana": "あなたのみせはどのみせですか。",
-    "kanji": "あなたのお店はどのお店ですか。",
+    "kanji": "あなたの店はどの店ですか。",
     "course": 5,
     "wrongAnswers": [
       "Quel livre est-ce ?",
@@ -1122,15 +1122,15 @@
   },
   {
     "id": "PB507",
-    "fr": "Ce livre est intéressant.",
-    "romaji": "Kono hon wa omoshiroi desu.",
-    "kana": "このほんはおもしろいです。",
-    "kanji": "この本は面白いです。",
+    "fr": "Ce magasin est grand.",
+    "romaji": "Kono mise wa ookii desu.",
+    "kana": "このみせはおおきいです。",
+    "kanji": "この店は大きいです。",
     "course": 5,
     "wrongAnswers": [
-      "Quel livre est-ce ?",
-      "Le livre n’est pas ancien.",
-      "Le livre est sur le bureau."
+      "Ce magasin est petit.",
+      "Ce magasin n'est pas grand.",
+      "Ce train est grand."
     ]
   },
   {
@@ -1403,7 +1403,7 @@
     "wrongAnswers": [
       "Naruto mange des ramens.",
       "Naruto a des amis.",
-      "Traduction proche mais incorrecte 1 : Naruto a des ramens."
+      "Naruto n'a pas de ramens."
     ]
   },
   {
@@ -1442,7 +1442,7 @@
     "wrongAnswers": [
       "Naruto a des ramens.",
       "Naruto mange des ramens.",
-      "Traduction proche mais incorrecte 1 : Naruto a des amis."
+      "Naruto n'a pas d'amis."
     ]
   },
   {
@@ -1591,8 +1591,8 @@
   {
     "id": "PB1123",
     "fr": "Marc est-il français ?",
-    "romaji": "Māku-san wa Furansujin desu ka.",
-    "kana": "まーくさんはふらんすじんですか。",
+    "romaji": "Maaku-san wa Furansujin desu ka.",
+    "kana": "マークさんはフランスじんですか。",
     "kanji": "マークさんはフランス人ですか。",
     "course": 1,
     "wrongAnswers": [
@@ -1605,7 +1605,7 @@
     "id": "PB1124",
     "fr": "Sakura n’est pas française.",
     "romaji": "Sakura-san wa Furansujin ja arimasen.",
-    "kana": "さくらさんはふらんすじんじゃありません。",
+    "kana": "さくらさんはフランスじんじゃありません。",
     "kanji": "さくらさんはフランス人じゃありません。",
     "course": 1,
     "wrongAnswers": [
@@ -1941,15 +1941,15 @@
   },
   {
     "id": "PB1150",
-    "fr": "Mika est en forme.",
-    "romaji": "Mika-san wa genki desu.",
-    "kana": "みかさんはげんきです。",
-    "kanji": "みかさんは元気です。",
+    "fr": "Le chat est petit.",
+    "romaji": "Neko wa chiisai desu.",
+    "kana": "ねこはちいさいです。",
+    "kanji": "猫は小さいです。",
     "course": 1,
     "wrongAnswers": [
-      "Mika n’est pas en forme.",
-      "Mika est-elle en forme ?",
-      "Yuki est étudiante."
+      "Le chat est grand.",
+      "Le chien est petit.",
+      "Le chat n’est pas petit."
     ]
   },
   {
@@ -2149,15 +2149,15 @@
   },
   {
     "id": "PB1216",
-    "fr": "Je déteste le natto.",
-    "romaji": "Watashi wa nattoo ga kirai desu.",
-    "kana": "わたしはなっとうがきらいです。",
-    "kanji": "私は納豆が嫌いです。",
+    "fr": "J’aime le lait.",
+    "romaji": "Watashi wa gyuunyuu ga suki desu.",
+    "kana": "わたしはぎゅうにゅうがすきです。",
+    "kanji": "私は牛乳が好きです。",
     "course": 2,
     "wrongAnswers": [
-      "Je n’aime pas le natto.",
-      "J’aime le natto.",
-      "Je déteste le tofu."
+      "Je déteste le lait.",
+      "J’aime le café.",
+      "Je n’aime pas le lait."
     ]
   },
   {
@@ -2214,15 +2214,15 @@
   },
   {
     "id": "PB1221",
-    "fr": "Je n’aime vraiment pas le café.",
+    "fr": "Je déteste vraiment le café.",
     "romaji": "Watashi wa koohii ga daikirai desu.",
     "kana": "わたしはコーヒーがだいきらいです。",
     "kanji": "私はコーヒーが大嫌いです。",
     "course": 2,
     "wrongAnswers": [
-      "Je n’aime pas le café.",
+      "Je n’aime pas trop le café.",
       "J’adore le café.",
-      "Je déteste le thé."
+      "Je déteste vraiment le thé."
     ]
   },
   {
@@ -2292,15 +2292,15 @@
   },
   {
     "id": "PB1227",
-    "fr": "Je n’aime vraiment pas les légumes.",
+    "fr": "Je déteste vraiment les légumes.",
     "romaji": "Watashi wa yasai ga daikirai desu.",
     "kana": "わたしはやさいがだいきらいです。",
     "kanji": "私は野菜が大嫌いです。",
     "course": 2,
     "wrongAnswers": [
-      "Je n’aime pas les légumes.",
+      "Je n’aime pas trop les légumes.",
       "J’adore les légumes.",
-      "Je déteste les fruits."
+      "Je déteste vraiment les fruits."
     ]
   },
   {
@@ -2734,15 +2734,15 @@
   },
   {
     "id": "PB4051",
-    "fr": "Naruto mange des ramens.",
-    "romaji": "Naruto wa raamen o tabemasu.",
-    "kana": "なるとはらーめんをたべます。",
-    "kanji": "ナルトはラーメンを食べます。",
+    "fr": "Naruto regarde un film.",
+    "romaji": "Naruto wa eiga o mimasu.",
+    "kana": "なるとはえいがをみます。",
+    "kanji": "ナルトは映画を見ます。",
     "course": 4,
     "wrongAnswers": [
-      "Naruto ne mange pas de ramens.",
-      "Naruto boit des ramens.",
-      "Naruto mange du riz."
+      "Naruto ne regarde pas de film.",
+      "Naruto regarde un livre.",
+      "Sasuke regarde un film."
     ]
   },
   {
@@ -2760,15 +2760,15 @@
   },
   {
     "id": "PB4053",
-    "fr": "Sakura écrit une lettre.",
-    "romaji": "Sakura wa tegami o kakimasu.",
-    "kana": "さくらはてがみをかきます。",
-    "kanji": "サクラは手紙を書きます。",
+    "fr": "Tanaka lit un livre.",
+    "romaji": "Tanaka-san wa hon o yomimasu.",
+    "kana": "たなかさんはほんをよみます。",
+    "kanji": "田中さんは本を読みます。",
     "course": 4,
     "wrongAnswers": [
-      "Sakura n'écrit pas de lettre.",
-      "Sakura lit une lettre.",
-      "Sakura écrit un livre."
+      "Tanaka ne lit pas de livre.",
+      "Tanaka écrit un livre.",
+      "Yuki lit un livre."
     ]
   },
   {
@@ -2799,15 +2799,15 @@
   },
   {
     "id": "PB4056",
-    "fr": "Yuki nage.",
-    "romaji": "Yuki-san wa oyogimasu.",
-    "kana": "ゆきさんはおよぎます。",
-    "kanji": "ゆきさんは泳ぎます。",
+    "fr": "Mika dort.",
+    "romaji": "Mika-san wa nemasu.",
+    "kana": "みかさんはねます。",
+    "kanji": "みかさんは寝ます。",
     "course": 4,
     "wrongAnswers": [
-      "Yuki ne nage pas.",
-      "Yuki marche.",
-      "Yuki joue."
+      "Mika ne dort pas.",
+      "Mika se lève.",
+      "Yuki dort."
     ]
   },
   {
@@ -2994,15 +2994,15 @@
   },
   {
     "id": "PB4071",
-    "fr": "Il y a trois livres.",
-    "romaji": "Hon ga san-satsu arimasu.",
-    "kana": "ほんがさんさつあります。",
-    "kanji": "本が三冊あります。",
+    "fr": "Je parle japonais.",
+    "romaji": "Watashi wa nihongo o hanashimasu.",
+    "kana": "わたしはにほんごをはなします。",
+    "kanji": "私は日本語を話します。",
     "course": 4,
     "wrongAnswers": [
-      "Il y a deux livres.",
-      "Il y a trois stylos.",
-      "Il n'y a pas trois livres."
+      "Je ne parle pas japonais.",
+      "Je lis du japonais.",
+      "Tanaka parle japonais."
     ]
   },
   {
@@ -3111,15 +3111,15 @@
   },
   {
     "id": "PB4080",
-    "fr": "Nous faisons une réservation.",
+    "fr": "Je fais une réservation.",
     "romaji": "Yoyaku o shimasu.",
     "kana": "よやくをします。",
     "kanji": "予約をします。",
     "course": 4,
     "wrongAnswers": [
-      "Nous annulons la réservation.",
-      "Nous ne faisons pas de réservation.",
-      "Nous faisons la cuisine."
+      "J'annule une réservation.",
+      "Je ne fais pas de réservation.",
+      "Je fais la cuisine."
     ]
   },
   {
@@ -3176,15 +3176,15 @@
   },
   {
     "id": "PB5055",
-    "fr": "Où sont les toilettes ?",
-    "romaji": "Toire wa doko desu ka.",
-    "kana": "といれはどこですか。",
-    "kanji": "トイレはどこですか。",
+    "fr": "Où est l'hôtel ?",
+    "romaji": "Hoteru wa doko desu ka.",
+    "kana": "ホテルはどこですか。",
+    "kanji": "ホテルはどこですか。",
     "course": 5,
     "wrongAnswers": [
       "Où est la gare ?",
-      "Que sont les toilettes ?",
-      "Combien coûtent les toilettes ?"
+      "Où est le restaurant ?",
+      "Où est le konbini ?"
     ]
   },
   {
@@ -3202,15 +3202,15 @@
   },
   {
     "id": "PB5057",
-    "fr": "Où est la gare ?",
-    "romaji": "Eki wa doko desu ka.",
-    "kana": "えきはどこですか。",
-    "kanji": "駅はどこですか。",
+    "fr": "Où est le restaurant ?",
+    "romaji": "Resutoran wa doko desu ka.",
+    "kana": "レストランはどこですか。",
+    "kanji": "レストランはどこですか。",
     "course": 5,
     "wrongAnswers": [
-      "Où est l'entrée ?",
-      "Où est l'arrêt de bus ?",
-      "Qu'est-ce que la gare ?"
+      "Où est la gare ?",
+      "Où est le konbini ?",
+      "Le restaurant est-il là-bas ?"
     ]
   },
   {
@@ -3280,28 +3280,28 @@
   },
   {
     "id": "PB5063",
-    "fr": "Ça prend environ combien de temps ?",
-    "romaji": "Dore gurai kakarimasu ka.",
-    "kana": "どれぐらいかかりますか。",
-    "kanji": "どれぐらいかかりますか。",
+    "fr": "Combien coûte ce sac ?",
+    "romaji": "Kono kaban wa ikura desu ka.",
+    "kana": "このかばんはいくらですか。",
+    "kanji": "このかばんはいくらですか。",
     "course": 5,
     "wrongAnswers": [
-      "Ça coûte environ combien ?",
-      "C'est à quelle heure ?",
-      "Où cela prend-il du temps ?"
+      "Combien coûte ce billet ?",
+      "Où est ce sac ?",
+      "Ce sac est-il à toi ?"
     ]
   },
   {
     "id": "PB5064",
-    "fr": "C'est à environ cinq minutes à pied.",
-    "romaji": "Aruite go-fun gurai desu.",
-    "kana": "あるいてごふんぐらいです。",
-    "kanji": "歩いて五分ぐらいです。",
+    "fr": "Où est la pharmacie ?",
+    "romaji": "Yakkyoku wa doko desu ka.",
+    "kana": "やっきょくはどこですか。",
+    "kanji": "薬局はどこですか。",
     "course": 5,
     "wrongAnswers": [
-      "C'est à environ dix minutes à pied.",
-      "C'est à environ cinq minutes en train.",
-      "C'est à environ cinq heures à pied."
+      "Où est la gare ?",
+      "Où est l'hôtel ?",
+      "La pharmacie est-elle ici ?"
     ]
   },
   {
@@ -3813,15 +3813,15 @@
   },
   {
     "id": "PB644",
-    "fr": "Naruto n’a pas d’argent.",
-    "romaji": "Naruto wa okane ga arimasen.",
-    "kana": "なるとは おかねが ありません。",
-    "kanji": "ナルトはお金がありません。",
+    "fr": "Sakura n'a pas d'argent.",
+    "romaji": "Sakura wa okane ga arimasen.",
+    "kana": "さくらは おかねが ありません。",
+    "kanji": "さくらはお金がありません。",
     "course": 6,
     "wrongAnswers": [
-      "Naruto a de l’argent.",
-      "Sasuke n’a pas d’argent.",
-      "Naruto n’a pas de médicaments."
+      "Sakura a de l'argent.",
+      "Naruto n'a pas d'argent.",
+      "Sakura n'a pas de médicaments."
     ]
   },
   {
@@ -3910,8 +3910,8 @@
     "kanji": "本は机の上にあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le livre est sur la bureau.",
-      "Le livre est à droite le bureau.",
+      "Le livre est sous le bureau.",
+      "Le livre est à droite du bureau.",
       "Le livre est devant le bureau."
     ]
   },
@@ -3923,34 +3923,34 @@
     "kanji": "猫は椅子の下にいます。",
     "course": 7,
     "wrongAnswers": [
-      "Le chat est à droite la chaise.",
+      "Le chat est à droite de la chaise.",
       "Le chat est devant la chaise.",
       "Le chat est derrière la chaise."
     ]
   },
   {
     "id": "PB7003",
-    "fr": "Le konbini est à droite la gare.",
+    "fr": "Le konbini est à droite de la gare.",
     "romaji": "konbini wa eki no migi ni arimasu.",
     "kana": "コンビニは えきの みぎに あります。",
     "kanji": "コンビニは駅の右にあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le konbini est à gauche la gare.",
+      "Le konbini est à gauche de la gare.",
       "Le konbini est devant la gare.",
       "Le konbini est derrière la gare."
     ]
   },
   {
     "id": "PB7004",
-    "fr": "La banque est à gauche le konbini.",
+    "fr": "La banque est à gauche du konbini.",
     "romaji": "ginkou wa konbini no hidari ni arimasu.",
     "kana": "ぎんこうは コンビニの ひだりに あります。",
     "kanji": "銀行はコンビニの左にあります。",
     "course": 7,
     "wrongAnswers": [
-      "La banque est à gauche la konbini.",
-      "La banque est à droite le konbini.",
+      "Le konbini est à gauche de la banque.",
+      "La banque est à droite du konbini.",
       "La banque est devant le konbini."
     ]
   },
@@ -3962,7 +3962,7 @@
     "kanji": "サスケは木の後ろにいます。",
     "course": 7,
     "wrongAnswers": [
-      "Sasuke est à droite l'arbre.",
+      "Sasuke est à droite de l'arbre.",
       "Sasuke est devant l'arbre.",
       "Sasuke est dans l'arbre."
     ]
@@ -3975,20 +3975,20 @@
     "kanji": "子供は部屋の中にいます。",
     "course": 7,
     "wrongAnswers": [
-      "L'enfant est à droite la chambre.",
+      "L'enfant est à droite de la chambre.",
       "L'enfant est devant la chambre.",
       "L'enfant est derrière la chambre."
     ]
   },
   {
     "id": "PB7007",
-    "fr": "Le supermarché est à gauche la gare.",
+    "fr": "Le supermarché est à gauche de la gare.",
     "romaji": "suupaa wa eki no hidari ni arimasu.",
     "kana": "スーパーは えきの ひだりに あります。",
     "kanji": "スーパーは駅の左にあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le supermarché est à droite la gare.",
+      "Le supermarché est à droite de la gare.",
       "Le supermarché est devant la gare.",
       "Le supermarché est derrière la gare."
     ]
@@ -4001,8 +4001,8 @@
     "kanji": "鍵は鞄の中にあります。",
     "course": 7,
     "wrongAnswers": [
-      "La clé est dans la sac.",
-      "La clé est à droite le sac.",
+      "La clé est sur le sac.",
+      "La clé est à droite du sac.",
       "La clé est devant le sac."
     ]
   },
@@ -4014,7 +4014,7 @@
     "kanji": "銀行は駅の前にあります。",
     "course": 7,
     "wrongAnswers": [
-      "La banque est à droite la gare.",
+      "La banque est à droite de la gare.",
       "La banque est derrière la gare.",
       "La banque est dans la gare."
     ]
@@ -4027,7 +4027,7 @@
     "kanji": "犬は家の後ろにいます。",
     "course": 7,
     "wrongAnswers": [
-      "Le chien est à droite la maison.",
+      "Le chien est à droite de la maison.",
       "Le chien est devant la maison.",
       "Le chien est dans la maison."
     ]
@@ -4040,8 +4040,8 @@
     "kanji": "お金は鞄の中にあります。",
     "course": 7,
     "wrongAnswers": [
-      "L'argent est dans la sac.",
-      "L'argent est à droite le sac.",
+      "L'argent est sous le sac.",
+      "L'argent est à droite du sac.",
       "L'argent est devant le sac."
     ]
   },
@@ -4053,7 +4053,7 @@
     "kanji": "ナルトは学校の前にいます。",
     "course": 7,
     "wrongAnswers": [
-      "Naruto est à droite l'école.",
+      "Naruto est à droite de l'école.",
       "Naruto est derrière l'école.",
       "Naruto est dans l'école."
     ]
@@ -4066,7 +4066,7 @@
     "kanji": "テーブルは椅子の上にあります。",
     "course": 7,
     "wrongAnswers": [
-      "La table est à droite la chaise.",
+      "La table est à droite de la chaise.",
       "La table est devant la chaise.",
       "La table est derrière la chaise."
     ]
@@ -4079,20 +4079,20 @@
     "kanji": "本はベッドの下にあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le livre est sous la lit.",
-      "Le livre est à droite le lit.",
+      "Le livre est sur le lit.",
+      "Le livre est à droite du lit.",
       "Le livre est devant le lit."
     ]
   },
   {
     "id": "PB7015",
-    "fr": "Sakura est à droite la gare.",
+    "fr": "Sakura est à droite de la gare.",
     "romaji": "Sakura wa eki no migi ni imasu.",
     "kana": "さくらは えきの みぎに います。",
     "kanji": "さくらは駅の右にいます。",
     "course": 7,
     "wrongAnswers": [
-      "Sakura est à gauche la gare.",
+      "Sakura est à gauche de la gare.",
       "Sakura est devant la gare.",
       "Sakura est derrière la gare."
     ]
@@ -4105,7 +4105,7 @@
     "kanji": "友達は部屋の中にいます。",
     "course": 7,
     "wrongAnswers": [
-      "L'ami est à droite la chambre.",
+      "L'ami est à droite de la chambre.",
       "L'ami est devant la chambre.",
       "L'ami est derrière la chambre."
     ]
@@ -4118,20 +4118,20 @@
     "kanji": "車は家の前にあります。",
     "course": 7,
     "wrongAnswers": [
-      "La voiture est à droite la maison.",
+      "La voiture est à droite de la maison.",
       "La voiture est derrière la maison.",
       "La voiture est dans la maison."
     ]
   },
   {
     "id": "PB7018",
-    "fr": "Nezuko est à gauche l'arbre.",
+    "fr": "Nezuko est à gauche de l'arbre.",
     "romaji": "Nezuko wa ki no hidari ni imasu.",
     "kana": "ねずこは きの ひだりに います。",
     "kanji": "禰豆子は木の左にいます。",
     "course": 7,
     "wrongAnswers": [
-      "Nezuko est à droite l'arbre.",
+      "Nezuko est à droite de l'arbre.",
       "Nezuko est devant l'arbre.",
       "Nezuko est derrière l'arbre."
     ]
@@ -4144,8 +4144,8 @@
     "kanji": "時計は机の上にあります。",
     "course": 7,
     "wrongAnswers": [
-      "L'horloge est sur la bureau.",
-      "L'horloge est à droite le bureau.",
+      "L'horloge est sous le bureau.",
+      "L'horloge est à droite du bureau.",
       "L'horloge est devant le bureau."
     ]
   },
@@ -4157,8 +4157,8 @@
     "kanji": "猫はベッドの後ろにいます。",
     "course": 7,
     "wrongAnswers": [
-      "Le chat est derrière la lit.",
-      "Le chat est à droite le lit.",
+      "Le chat est sous le lit.",
+      "Le chat est à droite du lit.",
       "Le chat est devant le lit."
     ]
   },
@@ -4170,7 +4170,7 @@
     "kanji": "サスケは部屋の中にいます。",
     "course": 7,
     "wrongAnswers": [
-      "Sasuke est à droite la chambre.",
+      "Sasuke est à droite de la chambre.",
       "Sasuke est devant la chambre.",
       "Sasuke est derrière la chambre."
     ]
@@ -4183,20 +4183,20 @@
     "kanji": "鞄は机の下にあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le sac est sous la bureau.",
-      "Le sac est à droite le bureau.",
+      "Le sac est sur le bureau.",
+      "Le sac est à droite du bureau.",
       "Le sac est devant le bureau."
     ]
   },
   {
     "id": "PB7023",
-    "fr": "Le parc est à droite la gare.",
+    "fr": "Le parc est à droite de la gare.",
     "romaji": "kouen wa eki no migi ni arimasu.",
     "kana": "こうえんは えきの みぎに あります。",
     "kanji": "公園は駅の右にあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le parc est à gauche la gare.",
+      "Le parc est à gauche de la gare.",
       "Le parc est devant la gare.",
       "Le parc est derrière la gare."
     ]
@@ -4209,7 +4209,7 @@
     "kanji": "先生は学校の前にいます。",
     "course": 7,
     "wrongAnswers": [
-      "Le professeur est à droite l'école.",
+      "Le professeur est à droite de l'école.",
       "Le professeur est derrière l'école.",
       "Le professeur est dans l'école."
     ]
@@ -4222,7 +4222,7 @@
     "kanji": "自転車は家の後ろにあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le vélo est à droite la maison.",
+      "Le vélo est à droite de la maison.",
       "Le vélo est devant la maison.",
       "Le vélo est dans la maison."
     ]
@@ -4235,8 +4235,8 @@
     "kanji": "本は鞄の中にあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le livre est dans la sac.",
-      "Le livre est à droite le sac.",
+      "Le livre est sous le sac.",
+      "Le livre est à droite du sac.",
       "Le livre est devant le sac."
     ]
   },
@@ -4248,8 +4248,8 @@
     "kanji": "犬は公園の前にいます。",
     "course": 7,
     "wrongAnswers": [
-      "Le chien est devant la parc.",
-      "Le chien est à droite le parc.",
+      "Le chien est dans le parc.",
+      "Le chien est à droite du parc.",
       "Le chien est derrière le parc."
     ]
   },
@@ -4261,8 +4261,8 @@
     "kanji": "花は机の上にあります。",
     "course": 7,
     "wrongAnswers": [
-      "La fleur est sur la bureau.",
-      "La fleur est à droite le bureau.",
+      "La fleur est sous le bureau.",
+      "La fleur est à droite du bureau.",
       "La fleur est devant le bureau."
     ]
   },
@@ -4274,22 +4274,22 @@
     "kanji": "ナルトは木の後ろにいます。",
     "course": 7,
     "wrongAnswers": [
-      "Naruto est à droite l'arbre.",
+      "Naruto est à droite de l'arbre.",
       "Naruto est devant l'arbre.",
       "Naruto est dans l'arbre."
     ]
   },
   {
     "id": "PB7030",
-    "fr": "Les chaussures est sous la chaise.",
+    "fr": "Les chaussures sont sous la chaise.",
     "romaji": "kutsu wa isu no shita ni arimasu.",
     "kana": "くつは いすの したに あります。",
     "kanji": "靴は椅子の下にあります。",
     "course": 7,
     "wrongAnswers": [
-      "Les chaussures est à droite la chaise.",
-      "Les chaussures est devant la chaise.",
-      "Les chaussures est derrière la chaise."
+      "Les chaussures sont à droite de la chaise.",
+      "Les chaussures sont devant la chaise.",
+      "Les chaussures sont derrière la chaise."
     ]
   },
   {
@@ -4300,20 +4300,20 @@
     "kanji": "さくらは部屋の中にいます。",
     "course": 7,
     "wrongAnswers": [
-      "Sakura est à droite la chambre.",
+      "Sakura est à droite de la chambre.",
       "Sakura est devant la chambre.",
       "Sakura est derrière la chambre."
     ]
   },
   {
     "id": "PB7032",
-    "fr": "La gare est à gauche la banque.",
+    "fr": "La gare est à gauche de la banque.",
     "romaji": "eki wa ginkou no hidari ni arimasu.",
     "kana": "えきは ぎんこうの ひだりに あります。",
     "kanji": "駅は銀行の左にあります。",
     "course": 7,
     "wrongAnswers": [
-      "La gare est à droite la banque.",
+      "La gare est à droite de la banque.",
       "La gare est devant la banque.",
       "La gare est derrière la banque."
     ]
@@ -4326,7 +4326,7 @@
     "kanji": "鍵はテーブルの上にあります。",
     "course": 7,
     "wrongAnswers": [
-      "La clé est à droite la table.",
+      "La clé est à droite de la table.",
       "La clé est devant la table.",
       "La clé est derrière la table."
     ]
@@ -4339,7 +4339,7 @@
     "kanji": "子供は家の前にいます。",
     "course": 7,
     "wrongAnswers": [
-      "L'enfant est à droite la maison.",
+      "L'enfant est à droite de la maison.",
       "L'enfant est derrière la maison.",
       "L'enfant est dans la maison."
     ]
@@ -4352,7 +4352,7 @@
     "kanji": "コンビニは駅の後ろにあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le konbini est à droite la gare.",
+      "Le konbini est à droite de la gare.",
       "Le konbini est devant la gare.",
       "Le konbini est dans la gare."
     ]
@@ -4489,15 +4489,15 @@
   },
   {
     "id": "PB7046",
-    "fr": "Je rentre à la maison.",
-    "romaji": "Uchi ni kaerimasu.",
-    "kana": "うちに かえります。",
-    "kanji": "家に帰ります。",
+    "fr": "Sakura va à la gare.",
+    "romaji": "Sakura wa eki ni ikimasu.",
+    "kana": "さくらは えきに いきます。",
+    "kanji": "さくらは駅に行きます。",
     "course": 7,
     "wrongAnswers": [
-      "Je vais à la maison.",
-      "Je viens à la maison.",
-      "Je rentre à l'école."
+      "Sakura est à la gare.",
+      "Sakura rentre de la gare.",
+      "Sakura va à l'école."
     ]
   },
   {
@@ -4580,15 +4580,15 @@
   },
   {
     "id": "PB7053",
-    "fr": "Le konbini est derrière la gare.",
-    "romaji": "Konbini wa eki no ushiro ni arimasu.",
-    "kana": "コンビニは えきの うしろに あります。",
-    "kanji": "コンビニは駅の後ろにあります。",
+    "fr": "La banque est derrière la gare.",
+    "romaji": "Ginkou wa eki no ushiro ni arimasu.",
+    "kana": "ぎんこうは えきの うしろに あります。",
+    "kanji": "銀行は駅の後ろにあります。",
     "course": 7,
     "wrongAnswers": [
-      "Le konbini est devant la gare.",
-      "La gare est derrière le konbini.",
-      "Le konbini est à gauche de la gare."
+      "La banque est devant la gare.",
+      "La banque est à droite de la gare.",
+      "La gare est derrière la banque."
     ]
   },
   {
@@ -4853,15 +4853,15 @@
   },
   {
     "id": "PB8011",
-    "fr": "Je vais à Tokyo.",
-    "romaji": "Toukyou ni ikimasu.",
-    "kana": "とうきょうに いきます。",
-    "kanji": "東京に行きます。",
+    "fr": "Je vais à l'hôpital.",
+    "romaji": "Byouin ni ikimasu.",
+    "kana": "びょういんに いきます。",
+    "kanji": "病院に行きます。",
     "course": 8,
     "wrongAnswers": [
-      "Je travaille à Tokyo.",
-      "Je suis à Tokyo.",
-      "Je vais à Osaka."
+      "Je travaille à l'hôpital.",
+      "Je suis à l'hôpital.",
+      "Je vais à l'école."
     ]
   },
   {
@@ -4892,28 +4892,28 @@
   },
   {
     "id": "PB8014",
-    "fr": "Le chat est dans la chambre.",
-    "romaji": "Neko wa heya ni imasu.",
-    "kana": "ねこは へやに います。",
-    "kanji": "猫は部屋にいます。",
+    "fr": "Le chat est dans le parc.",
+    "romaji": "Neko wa kouen ni imasu.",
+    "kana": "ねこは こうえんに います。",
+    "kanji": "猫は公園にいます。",
     "course": 8,
     "wrongAnswers": [
-      "Le chat dort dans la chambre.",
-      "Le chat va dans la chambre.",
-      "Le chat est dans le parc."
+      "Le chat est dans la montagne.",
+      "Le chat va au parc.",
+      "Le chat est à l'hôpital."
     ]
   },
   {
     "id": "PB8015",
-    "fr": "Le livre est sur le bureau.",
-    "romaji": "Hon wa tsukue no ue ni arimasu.",
-    "kana": "ほんは つくえの うえに あります。",
-    "kanji": "本は机の上にあります。",
+    "fr": "Je lis un livre au parc.",
+    "romaji": "Kouen de hon o yomimasu.",
+    "kana": "こうえんで ほんを よみます。",
+    "kanji": "公園で本を読みます。",
     "course": 8,
     "wrongAnswers": [
-      "Le livre est sous le bureau.",
-      "Je lis un livre sur le bureau.",
-      "Le bureau est sur le livre."
+      "Je lis un livre à la maison.",
+      "Je suis au parc.",
+      "Je lis un manga au parc."
     ]
   },
   {
