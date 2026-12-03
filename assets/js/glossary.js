@@ -50,6 +50,14 @@
     th.textContent = "Premier cours";
     th.dataset.courseHeader = "true";
     header.appendChild(th);
+    // Première colonne : bouton audio (en-tête accessible, visuellement discret).
+    if (window.JAPONAIS_AUDIO && !header.querySelector("[data-audio-header]")) {
+      const audioTh = document.createElement("th");
+      audioTh.dataset.audioHeader = "true";
+      audioTh.className = "audio-col";
+      audioTh.innerHTML = '<span class="sr-only">Écouter</span>';
+      header.prepend(audioTh);
+    }
   }
 
   function mountCourseFilter(config, table) {
@@ -85,13 +93,18 @@
         row.dataset.vocabularyId = entry.id || "";
         row.dataset.adjectiveType = entry.typeAdjectif || "";
         row.dataset.courseIds = courseIdsFor(entry).join(",");
+        if (window.JAPONAIS_AUDIO) {
+          const audioCell = document.createElement("td");
+          audioCell.className = "audio-col";
+          window.JAPONAIS_AUDIO.bind(audioCell, entry.kana, { inside: true, lang: false, label: "Écouter" });
+          row.appendChild(audioCell);
+        }
         for (const column of config.columns) {
           const cell = document.createElement("td");
           if (column === "kanji") cell.className = "jp";
           if (column === "course" && !row.dataset.courseIds) cell.className = "course-unassigned";
           cell.textContent = cellValue(entry, column);
           if (column === "kanji") cell.lang = "ja";
-          if (column === "kana") window.JAPONAIS_AUDIO?.bind(cell, entry.kana, { inside: true });
           row.appendChild(cell);
         }
         fragment.appendChild(row);
