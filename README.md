@@ -36,3 +36,4 @@ Un bouton 🔊 lit à voix haute les textes japonais (glossaires, jeux de vocabu
 - La lecture est un peu ralentie (0,85) et privilégie une voix japonaise installée sur l'appareil (Kyoko sous macOS). Sans voix japonaise, les boutons sont masqués.
 - Avec certains navigateurs (ex. voix « Google 日本語 » de Chrome), la voix peut être traitée par un service distant : seul le texte japonais du cours est alors transmis, jamais de donnée personnelle.
 - Dans les jeux, la bonne réponse est prononcée après validation ; les kanji isolés ne sont pas lus (lecture ambiguë hors contexte).
+- Jeu de grammaire, option « Écoute » : **écoute seule** (la phrase japonaise n'est jamais affichée avant la réponse, seulement lue) ou **hybride** (chaque question tire au hasard entre français → japonais, japonais → français et écoute seule). L'option n'apparaît que si une voix japonaise est disponible.

@@ -10,6 +10,7 @@
   "use strict";
   const synth = window.speechSynthesis;
   const supported = Boolean(synth && window.SpeechSynthesisUtterance);
+  const ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="speak-cone" d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="speak-wave w1" d="M15 9.2a4 4 0 0 1 0 5.6"/><path class="speak-wave w2" d="M17.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg>';
   const RATE = 0.85; // un peu plus lent que la normale pour l'apprentissage
   const buttons = new WeakMap();
   const all = new Set();
@@ -39,13 +40,31 @@
     for (const button of all) button.hidden = !available();
   }
 
-  function speak(text) {
+  let playing = null;
+  const setPlaying = (button) => {
+    if (playing && playing !== button) playing.classList.remove("is-playing");
+    playing = button || null;
+    if (button) button.classList.add("is-playing");
+  };
+
+  function speak(text, button) {
     if (!available() || !text) return;
     synth.cancel();
+    setPlaying(null);
     const utterance = new SpeechSynthesisUtterance(String(text));
     utterance.lang = "ja-JP";
     utterance.rate = RATE;
     if (voice) utterance.voice = voice;
+    // Animation des ondes pendant la lecture (le bouton est retrouvé par son texte si non fourni).
+    const target = button || [...all].find((b) => b.dataset.text === String(text) && b.isConnected);
+    if (target) {
+      utterance.onstart = () => setPlaying(target);
+      const stop = () => { if (playing === target) setPlaying(null); };
+      utterance.onend = stop;
+      utterance.onerror = stop;
+      target.classList.add("is-playing");
+      playing = target;
+    }
     synth.speak(utterance);
   }
 
@@ -65,12 +84,12 @@
       button = document.createElement("button");
       button.type = "button";
       button.className = "speak-btn";
-      button.textContent = "🔊";
+      button.innerHTML = ICON;
       button.title = "Écouter la prononciation";
       button.addEventListener("click", (event) => {
         event.preventDefault();
         event.stopPropagation();
-        speak(button.dataset.text);
+        speak(button.dataset.text, button);
       });
       buttons.set(element, button);
       all.add(button);

@@ -2565,6 +2565,8 @@
   };
   let autoAdvanceTimer = null;
   let mode = "fr-ja";
+  let listenOnly = false; // question en « écoute seule » : la phrase japonaise est lue, jamais affichée avant la réponse
+  let listenMode = "off"; // "off" | "only" (toutes les questions) | "hybrid" (mélange texte français / japonais / écoute)
   let displayScript = "kana";
   let questionRegister = "polite";
   let activeOptions = [];
@@ -2777,6 +2779,10 @@
       displayScript = document.querySelector(
         'input[name="writingMode"]:checked'
       ).value;
+      // L'écoute seule porte sur la phrase japonaise à traduire : elle impose japonais → français.
+      listenMode = mode !== "particles" && window.JAPONAIS_AUDIO?.available() ? $("listenMode")?.value || "off" : "off";
+      if (listenMode !== "off") mode = "ja-fr"; // l'écoute porte sur la phrase japonaise à traduire
+      listenOnly = listenMode === "only";
     }
     let source;
     if (replayItems) {
@@ -2797,14 +2803,17 @@
       return;
     }
     if (!replayItems && mode !== "particles") {
-      const hasFourDistinctChoices = ["polite", "casual"].every((register) => {
-        const labels = source.map((question) =>
-          mode === "ja-fr"
-            ? normalizeChoice(question.french)
-            : normalizeChoice(question.japanese(displayScript, register))
-        );
-        return new Set(labels).size >= 4;
-      });
+      const checkedModes = listenMode === "hybrid" ? ["ja-fr", "fr-ja"] : [mode];
+      const hasFourDistinctChoices = ["polite", "casual"].every((register) =>
+        checkedModes.every((checkedMode) => {
+          const labels = source.map((question) =>
+            checkedMode === "ja-fr"
+              ? normalizeChoice(question.french)
+              : normalizeChoice(question.japanese(displayScript, register))
+          );
+          return new Set(labels).size >= 4;
+        })
+      );
       if (!hasFourDistinctChoices) {
         if (messageElement)
           messageElement.textContent =
@@ -2854,13 +2863,24 @@
         "Choisis la phrase japonaise correcte parmi les quatre propositions. Les formes polies et familières alternent automatiquement.";
       renderSentenceChoices(question);
     } else if (mode === "ja-fr") {
-      $("promptText").textContent = question.japanese(
-        displayScript,
-        questionRegister
-      );
-      window.JAPONAIS_AUDIO?.bind($("promptText"), question.japanese("kana", questionRegister));
-      $("promptHelp").textContent =
-        "Choisis la traduction française qui correspond à cette phrase.";
+      const audio = window.JAPONAIS_AUDIO;
+      if (listenOnly) {
+        // Texte masqué : seul le bouton 🔊 donne la phrase (lue une première fois automatiquement).
+        const heard = question.japanese("kana", questionRegister);
+        $("promptText").textContent = "🎧 Écoute la phrase";
+        audio?.bind($("promptText"), heard, { label: "Réécouter la phrase", lang: false });
+        audio?.speak(heard);
+        $("promptHelp").textContent =
+          "Appuie sur 🔊 pour réécouter, puis choisis la traduction française qui correspond.";
+      } else {
+        $("promptText").textContent = question.japanese(
+          displayScript,
+          questionRegister
+        );
+        audio?.bind($("promptText"), question.japanese("kana", questionRegister));
+        $("promptHelp").textContent =
+          "Choisis la traduction française qui correspond à cette phrase.";
+      }
       renderSentenceChoices(question);
     } else {
       $("promptText").textContent = question
@@ -2880,6 +2900,12 @@
     state.attempts = 0;
     selectedChoiceKey = null;
     questionRegister = currentRegister();
+    if (listenMode === "hybrid") {
+      // Mode hybride : chaque question tire au hasard entre français → japonais, japonais → français et écoute seule.
+      const kind = ["fr-ja", "ja-fr", "listen"][Math.floor(Math.random() * 3)];
+      mode = kind === "fr-ja" ? "fr-ja" : "ja-fr";
+      listenOnly = kind === "listen";
+    }
     $("progressText").textContent = `Question ${state.index + 1} / ${
       state.deck.length
     }`;
@@ -2895,7 +2921,9 @@
       mode === "particles"
         ? "Jeu des particules · は・が・を・か・の"
         : mode === "ja-fr"
-        ? "Japonais → français"
+        ? listenOnly
+          ? "Écoute seule → français"
+          : "Japonais → français"
         : "Français → japonais";
     $("feedback").textContent = "";
     window.JAPONAIS_AUDIO?.unbind($("feedback"));
@@ -2924,6 +2952,11 @@
     });
     $("feedback").textContent = message;
     if (mode === "fr-ja") window.JAPONAIS_AUDIO?.bind($("feedback"), question.japanese("kana", questionRegister), { label: "Écouter la phrase", lang: false });
+    if (listenOnly) {
+      // Après la réponse, on révèle la phrase entendue.
+      $("promptText").textContent = question.japanese(displayScript, questionRegister);
+      window.JAPONAIS_AUDIO?.bind($("promptText"), question.japanese("kana", questionRegister));
+    }
     $("feedback").className = `message ${correct ? "good" : "bad"}`;
     $("nextButton").hidden = false;
     $("skipButton").hidden = true;
@@ -3113,6 +3146,13 @@
     "clearProgressButton"
   );
   $("startButton").addEventListener("click", () => startSession());
+  // L'option « Écoute seule » n'apparaît que si le navigateur a une voix japonaise.
+  const syncListenOption = () => {
+    const label = $("listenModeLabel");
+    if (label) label.hidden = !window.JAPONAIS_AUDIO?.available();
+  };
+  syncListenOption();
+  window.speechSynthesis?.addEventListener?.("voiceschanged", syncListenOption);
   $("choiceValidateButton").addEventListener("click", validateChoice);
   $("answerForm").addEventListener("submit", (event) => event.preventDefault());
   $("skipButton").addEventListener("click", skipQuestion);
