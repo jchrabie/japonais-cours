@@ -2852,6 +2852,7 @@
 
   function showAnswerModeForPrompt(question) {
     $("choiceArea").hidden = false;
+    $("promptText").classList.toggle("is-listen", mode === "ja-fr" && listenOnly);
     // Each QCM choice is evaluated immediately when selected.
     $("choiceValidateButton").hidden = true;
     $("choiceValidateButton").disabled = false;
@@ -2954,6 +2955,7 @@
     if (mode === "fr-ja") window.JAPONAIS_AUDIO?.bind($("feedback"), question.japanese("kana", questionRegister), { label: "Écouter la phrase", lang: false });
     if (listenOnly) {
       // Après la réponse, on révèle la phrase entendue.
+      $("promptText").classList.remove("is-listen"); // la phrase est révélée : bouton de taille normale
       $("promptText").textContent = question.japanese(displayScript, questionRegister);
       window.JAPONAIS_AUDIO?.bind($("promptText"), question.japanese("kana", questionRegister));
     }

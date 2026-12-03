@@ -45,3 +45,14 @@ td .speak-btn { --speak-size: 2rem; }
   .speak-btn.is-playing::after { animation: none; opacity: .6; }
   .speak-btn.is-playing .w1, .speak-btn.is-playing .w2 { animation: none; opacity: 1; }
 }
+
+/* Écoute seule : grand bouton carré arrondi, centré sous la consigne. */
+.is-listen { text-align: center; }
+.is-listen + .speak-btn {
+  --speak-size: 7rem;
+  display: grid;
+  margin: 1.25rem auto;
+  border-radius: 1.75rem;
+}
+.is-listen + .speak-btn svg { width: 52%; height: 52%; }
+.is-listen + .speak-btn.is-playing::after { border-radius: 1.75rem; }
