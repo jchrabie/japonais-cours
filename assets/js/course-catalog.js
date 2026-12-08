@@ -1,4 +1,4 @@
-/* Catalogue de progression construit à partir des fiches et supports des cours 1 à 8.
+/* Catalogue de progression construit à partir des fiches et supports des cours 1 à 9.
  * Les cours proposés dans l'interface sont uniquement ceux dont le contenu est disponible.
  * vocabularyCourses = cours dans lesquels le mot est enseigné ou pratiqué.
  * Le tableau du glossaire n'affiche que le premier cours (le plus petit numéro).
@@ -14,7 +14,8 @@
     { id: 5, label: "Cours 5", title: "Mots interrogatifs, démonstratifs こそあど, ville, achats et horaires (autonomie 5)" },
     { id: 6, label: "Cours 6", title: "Dire l’heure et utiliser ある / いる : localisation, possession et existence" },
     { id: 7, label: "Cours 7", title: "Mots de position, の et に : lieu, moment et destination" },
-    { id: 8, label: "Cours 8", title: "La particule で, les adverbes et « aimer faire » (〜のが すき)" }
+    { id: 8, label: "Cours 8", title: "La particule で, les adverbes et « aimer faire » (〜のが すき)" },
+    { id: 9, label: "Cours 9", title: "Les pronoms personnels, le passé poli (ました) et la particule と" }
   ];
 
   const vocabularyCourses = {};
@@ -121,6 +122,21 @@
     "verbes-012","verbes-016","verbes-034","verbes-052","verbes-109","verbes-110",
     "adj-015","adj-016","adj-017","adj-020","adj-022","adj-024","adj-032","adj-067","adj-068","adj-069"
   ], 8);
+
+  // Cours 9 : pronoms personnels (et pluriel en たち), passé poli (ました / ませんでした) et particule と.
+  addCourses([
+    "noms-430","noms-431","noms-432","noms-433","noms-434","noms-435","noms-436","noms-437",
+    "noms-438","noms-439","noms-440","noms-441","noms-442","noms-443","adj-006","adj-015",
+    "adj-067","noms-001","noms-003","noms-004","noms-005","noms-009","noms-011","noms-013",
+    "noms-017","noms-018","noms-019","noms-020","noms-035","noms-037","noms-040","noms-042",
+    "noms-043","noms-044","noms-046","noms-048","noms-060","noms-061","noms-062","noms-063",
+    "noms-064","noms-065","noms-071","noms-103","noms-114","noms-115","noms-116","noms-117",
+    "noms-120","noms-121","noms-126","noms-142","noms-155","noms-168","noms-188","noms-413",
+    "noms-414","noms-416","noms-417","noms-418","noms-421","verbes-001","verbes-002","verbes-003",
+    "verbes-004","verbes-005","verbes-006","verbes-007","verbes-010","verbes-012","verbes-016","verbes-031",
+    "verbes-032","verbes-033","verbes-039","verbes-040","verbes-042","verbes-047","verbes-102","verbes-103",
+    "verbes-109"
+  ], 9);
 
   const grammarConceptCourses = {
     "copula-noun": [1],

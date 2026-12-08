@@ -5435,8 +5435,827 @@
       "Kakashi travaille souvent à l'école.",
       "Kakashi va souvent à l'hôpital."
     ]
+  },
+  {
+    "id": "PB9001",
+    "fr": "Je suis étudiant.",
+    "romaji": "Watashi wa gakusei desu.",
+    "kana": "わたしは がくせいです。",
+    "kanji": "私は学生です。",
+    "course": 9,
+    "wrongAnswers": [
+      "Tu es étudiant.",
+      "Je suis professeur.",
+      "Je ne suis pas étudiant."
+    ]
+  },
+  {
+    "id": "PB9002",
+    "fr": "Je suis français.",
+    "romaji": "Boku wa Furansujin desu.",
+    "kana": "ぼくは フランスじんです。",
+    "kanji": "僕はフランス人です。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je suis japonais.",
+      "Il est français.",
+      "Je ne suis pas français."
+    ]
+  },
+  {
+    "id": "PB9003",
+    "fr": "Il est japonais.",
+    "romaji": "Kare wa Nihonjin desu.",
+    "kana": "かれは にほんじんです。",
+    "kanji": "彼は日本人です。",
+    "course": 9,
+    "wrongAnswers": [
+      "Elle est japonaise.",
+      "Il est français.",
+      "Il n’est pas japonais."
+    ]
+  },
+  {
+    "id": "PB9004",
+    "fr": "Elle est mignonne.",
+    "romaji": "Kanojo wa kawaii desu.",
+    "kana": "かのじょは かわいいです。",
+    "kanji": "彼女はかわいいです。",
+    "course": 9,
+    "wrongAnswers": [
+      "Il est mignon.",
+      "Elle est gentille.",
+      "Elle n’est pas mignonne."
+    ]
+  },
+  {
+    "id": "PB9005",
+    "fr": "Est-ce que tu manges des ramens ?",
+    "romaji": "Anata wa raamen o tabemasu ka.",
+    "kana": "あなたは ラーメンを たべますか。",
+    "kanji": "あなたはラーメンを食べますか。",
+    "course": 9,
+    "wrongAnswers": [
+      "Est-ce que tu manges des sushis ?",
+      "Est-ce que tu as mangé des ramens ?",
+      "Est-ce qu’il mange des ramens ?"
+    ]
+  },
+  {
+    "id": "PB9006",
+    "fr": "Nous sommes amis.",
+    "romaji": "Watashitachi wa tomodachi desu.",
+    "kana": "わたしたちは ともだちです。",
+    "kanji": "私たちは友達です。",
+    "course": 9,
+    "wrongAnswers": [
+      "Nous sommes étudiants.",
+      "Ils sont amis.",
+      "Nous ne sommes pas amis."
+    ]
+  },
+  {
+    "id": "PB9007",
+    "fr": "Ils sont étudiants.",
+    "romaji": "Karera wa gakusei desu.",
+    "kana": "かれらは がくせいです。",
+    "kanji": "彼らは学生です。",
+    "course": 9,
+    "wrongAnswers": [
+      "Elles sont étudiantes.",
+      "Ils sont professeurs.",
+      "Ils ne sont pas étudiants."
+    ]
+  },
+  {
+    "id": "PB9008",
+    "fr": "Vous êtes japonais ?",
+    "romaji": "Anatatachi wa Nihonjin desu ka.",
+    "kana": "あなたたちは にほんじんですか。",
+    "kanji": "あなたたちは日本人ですか。",
+    "course": 9,
+    "wrongAnswers": [
+      "Vous êtes français ?",
+      "Nous sommes japonais ?",
+      "Vous n’êtes pas japonais ?"
+    ]
+  },
+  {
+    "id": "PB9009",
+    "fr": "Elles sont professeurs.",
+    "romaji": "Kanojotachi wa sensei desu.",
+    "kana": "かのじょたちは せんせいです。",
+    "kanji": "彼女たちは先生です。",
+    "course": 9,
+    "wrongAnswers": [
+      "Ils sont professeurs.",
+      "Elles sont étudiantes.",
+      "Elles ne sont pas professeurs."
+    ]
+  },
+  {
+    "id": "PB9010",
+    "fr": "Naruto et les autres vont à l’école.",
+    "romaji": "Naruto-tachi wa gakkou ni ikimasu.",
+    "kana": "ナルトたちは がっこうに いきます。",
+    "kanji": "ナルトたちは学校に行きます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Naruto va à l’école.",
+      "Naruto et les autres vont au restaurant.",
+      "Naruto et les autres sont à l’école."
+    ]
+  },
+  {
+    "id": "PB9011",
+    "fr": "Tanaka et les autres mangent des ramens au restaurant.",
+    "romaji": "Tanaka-san-tachi wa resutoran de raamen o tabemasu.",
+    "kana": "たなかさんたちは レストランで ラーメンを たべます。",
+    "kanji": "田中さんたちはレストランでラーメンを食べます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Tanaka et les autres mangent des ramens à la maison.",
+      "Tanaka et les autres mangent des sushis au restaurant.",
+      "Tanaka et les autres ont mangé des ramens au restaurant."
+    ]
+  },
+  {
+    "id": "PB9012",
+    "fr": "Nous aimons les animés.",
+    "romaji": "Bokutachi wa anime ga suki desu.",
+    "kana": "ぼくたちは アニメが すきです。",
+    "kanji": "僕たちはアニメが好きです。",
+    "course": 9,
+    "wrongAnswers": [
+      "Nous détestons les animés.",
+      "Ils aiment les animés.",
+      "Nous aimons les mangas."
+    ]
+  },
+  {
+    "id": "PB9013",
+    "fr": "Je regarde des animés.",
+    "romaji": "Ore wa anime o miru.",
+    "kana": "おれは アニメを みる。",
+    "kanji": "俺はアニメを見る。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je regarde la télévision.",
+      "Je ne regarde pas d’animés.",
+      "Il regarde des animés."
+    ]
+  },
+  {
+    "id": "PB9014",
+    "fr": "J’aime les ramens.",
+    "romaji": "Atashi wa raamen ga suki desu.",
+    "kana": "あたしは ラーメンが すきです。",
+    "kanji": "あたしはラーメンが好きです。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je déteste les ramens.",
+      "J’aime les sushis.",
+      "Elle aime les ramens."
+    ]
+  },
+  {
+    "id": "PB9015",
+    "fr": "Toi, tu es mon ami.",
+    "romaji": "Omae wa tomodachi da.",
+    "kana": "おまえは ともだちだ。",
+    "kanji": "お前は友達だ。",
+    "course": 9,
+    "wrongAnswers": [
+      "Toi, tu n’es pas mon ami.",
+      "Toi, tu es mon professeur.",
+      "Toi, tu es étudiant."
+    ]
+  },
+  {
+    "id": "PB9016",
+    "fr": "Toi, qu’est-ce que tu manges ?",
+    "romaji": "Kimi wa nani o tabemasu ka.",
+    "kana": "きみは なにを たべますか。",
+    "kanji": "君は何を食べますか。",
+    "course": 9,
+    "wrongAnswers": [
+      "Toi, qu’est-ce que tu bois ?",
+      "Lui, qu’est-ce qu’il mange ?",
+      "Toi, qu’est-ce que tu as mangé ?"
+    ]
+  },
+  {
+    "id": "PB9017",
+    "fr": "Monsieur, vous lisez un livre ?",
+    "romaji": "Oniisan wa hon o yomimasu ka.",
+    "kana": "おにいさんは ほんを よみますか。",
+    "kanji": "お兄さんは本を読みますか。",
+    "course": 9,
+    "wrongAnswers": [
+      "Madame, vous lisez un livre ?",
+      "Monsieur, vous lisez un manga ?",
+      "Monsieur, avez-vous lu un livre ?"
+    ]
+  },
+  {
+    "id": "PB9018",
+    "fr": "Madame, vous buvez du café ?",
+    "romaji": "Oneesan wa koohii o nomimasu ka.",
+    "kana": "おねえさんは コーヒーを のみますか。",
+    "kanji": "お姉さんはコーヒーを飲みますか。",
+    "course": 9,
+    "wrongAnswers": [
+      "Monsieur, vous buvez du café ?",
+      "Madame, vous buvez du lait ?",
+      "Madame, avez-vous bu du café ?"
+    ]
+  },
+  {
+    "id": "PB9019",
+    "fr": "Maman travaille à l’hôpital.",
+    "romaji": "Okaasan wa byouin de hatarakimasu.",
+    "kana": "おかあさんは びょういんで はたらきます。",
+    "kanji": "お母さんは病院で働きます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Papa travaille à l’hôpital.",
+      "Maman travaille à l’école.",
+      "Maman est à l’hôpital."
+    ]
+  },
+  {
+    "id": "PB9020",
+    "fr": "Grand-père lit un livre au parc.",
+    "romaji": "Ojiisan wa kouen de hon o yomimasu.",
+    "kana": "おじいさんは こうえんで ほんを よみます。",
+    "kanji": "おじいさんは公園で本を読みます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Grand-mère lit un livre au parc.",
+      "Grand-père lit un livre à la maison.",
+      "Grand-père écrit un livre au parc."
+    ]
+  },
+  {
+    "id": "PB9021",
+    "fr": "Grand-mère dort à la maison.",
+    "romaji": "Obaasan wa uchi de nemasu.",
+    "kana": "おばあさんは うちで ねます。",
+    "kanji": "おばあさんは家で寝ます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Grand-père dort à la maison.",
+      "Grand-mère dort à l’hôtel.",
+      "Grand-mère ne dort pas à la maison."
+    ]
+  },
+  {
+    "id": "PB9022",
+    "fr": "J’ai mangé des sushis.",
+    "romaji": "Watashi wa sushi o tabemashita.",
+    "kana": "わたしは すしを たべました。",
+    "kanji": "私は寿司を食べました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je n’ai pas mangé de sushis.",
+      "Je mange des sushis.",
+      "J’ai mangé du poisson."
+    ]
+  },
+  {
+    "id": "PB9023",
+    "fr": "Il a bu de l’eau.",
+    "romaji": "Kare wa mizu o nomimashita.",
+    "kana": "かれは みずを のみました。",
+    "kanji": "彼は水を飲みました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Il n’a pas bu d’eau.",
+      "Il boit de l’eau.",
+      "Il a bu du café."
+    ]
+  },
+  {
+    "id": "PB9024",
+    "fr": "Elle a regardé la télévision.",
+    "romaji": "Kanojo wa terebi o mimashita.",
+    "kana": "かのじょは テレビを みました。",
+    "kanji": "彼女はテレビを見ました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Elle n’a pas regardé la télévision.",
+      "Elle regarde la télévision.",
+      "Elle a regardé un film."
+    ]
+  },
+  {
+    "id": "PB9025",
+    "fr": "J’ai acheté du pain.",
+    "romaji": "Watashi wa pan o kaimashita.",
+    "kana": "わたしは パンを かいました。",
+    "kanji": "私はパンを買いました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je n’ai pas acheté de pain.",
+      "J’ai acheté du lait.",
+      "J’achète du pain."
+    ]
+  },
+  {
+    "id": "PB9026",
+    "fr": "Naruto a lu un livre.",
+    "romaji": "Naruto wa hon o yomimashita.",
+    "kana": "ナルトは ほんを よみました。",
+    "kanji": "ナルトは本を読みました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Naruto n’a pas lu de livre.",
+      "Naruto lit un livre.",
+      "Naruto a écrit un livre."
+    ]
+  },
+  {
+    "id": "PB9027",
+    "fr": "Sakura a écouté de la musique.",
+    "romaji": "Sakura wa ongaku o kikimashita.",
+    "kana": "サクラは おんがくを ききました。",
+    "kanji": "サクラは音楽を聞きました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Sakura n’a pas écouté de musique.",
+      "Sakura écoute de la musique.",
+      "Sakura a écouté le professeur."
+    ]
+  },
+  {
+    "id": "PB9028",
+    "fr": "Hier, j’ai dormi à la maison.",
+    "romaji": "Watashi wa kinou uchi de nemashita.",
+    "kana": "わたしは きのう うちで ねました。",
+    "kanji": "私は昨日家で寝ました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Hier, je n’ai pas dormi à la maison.",
+      "Aujourd’hui, je dors à la maison.",
+      "Hier, j’ai dormi à l’hôtel."
+    ]
+  },
+  {
+    "id": "PB9029",
+    "fr": "Il s’est réveillé à six heures.",
+    "romaji": "Kare wa rokuji ni okimashita.",
+    "kana": "かれは ろくじに おきました。",
+    "kanji": "彼は六時に起きました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Il ne s’est pas réveillé à six heures.",
+      "Il s’est réveillé à huit heures.",
+      "Il se réveille à six heures."
+    ]
+  },
+  {
+    "id": "PB9030",
+    "fr": "J’ai fait mes devoirs.",
+    "romaji": "Watashi wa shukudai o shimashita.",
+    "kana": "わたしは しゅくだいを しました。",
+    "kanji": "私は宿題をしました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je n’ai pas fait mes devoirs.",
+      "Je fais mes devoirs.",
+      "J’ai fait la cuisine."
+    ]
+  },
+  {
+    "id": "PB9031",
+    "fr": "Elle est venue à l’école.",
+    "romaji": "Kanojo wa gakkou ni kimashita.",
+    "kana": "かのじょは がっこうに きました。",
+    "kanji": "彼女は学校に来ました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Elle n’est pas venue à l’école.",
+      "Elle est allée à l’école.",
+      "Elle est venue à la maison."
+    ]
+  },
+  {
+    "id": "PB9032",
+    "fr": "Je suis rentré à la maison.",
+    "romaji": "Watashi wa uchi ni kaerimashita.",
+    "kana": "わたしは うちに かえりました。",
+    "kanji": "私は家に帰りました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je ne suis pas rentré à la maison.",
+      "Je rentre à la maison.",
+      "Je suis rentré à l’hôtel."
+    ]
+  },
+  {
+    "id": "PB9033",
+    "fr": "Sasuke a travaillé à l’hôpital.",
+    "romaji": "Sasuke wa byouin de hatarakimashita.",
+    "kana": "サスケは びょういんで はたらきました。",
+    "kanji": "サスケは病院で働きました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Sasuke n’a pas travaillé à l’hôpital.",
+      "Sasuke a travaillé à l’école.",
+      "Sasuke travaille à l’hôpital."
+    ]
+  },
+  {
+    "id": "PB9034",
+    "fr": "Sakura a écrit son nom.",
+    "romaji": "Sakura wa namae o kakimashita.",
+    "kana": "サクラは なまえを かきました。",
+    "kanji": "サクラは名前を書きました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Sakura n’a pas écrit son nom.",
+      "Sakura écrit son nom.",
+      "Sakura a lu son nom."
+    ]
+  },
+  {
+    "id": "PB9035",
+    "fr": "J’ai attendu à la gare.",
+    "romaji": "Watashi wa eki de machimashita.",
+    "kana": "わたしは えきで まちました。",
+    "kanji": "私は駅で待ちました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je n’ai pas attendu à la gare.",
+      "J’ai attendu à l’école.",
+      "J’attends à la gare."
+    ]
+  },
+  {
+    "id": "PB9036",
+    "fr": "Sasuke s’est dépêché.",
+    "romaji": "Sasuke wa isogimashita.",
+    "kana": "サスケは いそぎました。",
+    "kanji": "サスケは急ぎました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Sasuke ne s’est pas dépêché.",
+      "Sasuke s’est reposé.",
+      "Naruto s’est dépêché."
+    ]
+  },
+  {
+    "id": "PB9037",
+    "fr": "Je n’ai pas mangé de pain.",
+    "romaji": "Watashi wa pan o tabemasen deshita.",
+    "kana": "わたしは パンを たべませんでした。",
+    "kanji": "私はパンを食べませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "J’ai mangé du pain.",
+      "Je n’ai pas acheté de pain.",
+      "Je ne mange pas de pain."
+    ]
+  },
+  {
+    "id": "PB9038",
+    "fr": "Je n’ai pas acheté de pain.",
+    "romaji": "Watashi wa pan o kaimasen deshita.",
+    "kana": "わたしは パンを かいませんでした。",
+    "kanji": "私はパンを買いませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "J’ai acheté du pain.",
+      "Je n’ai pas acheté de lait.",
+      "Je n’achète pas de pain."
+    ]
+  },
+  {
+    "id": "PB9039",
+    "fr": "Il n’a pas dormi hier.",
+    "romaji": "Kare wa kinou nemasen deshita.",
+    "kana": "かれは きのう ねませんでした。",
+    "kanji": "彼は昨日寝ませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Il a dormi hier.",
+      "Il n’a pas dormi aujourd’hui.",
+      "Elle n’a pas dormi hier."
+    ]
+  },
+  {
+    "id": "PB9040",
+    "fr": "Je ne me suis pas réveillé à six heures.",
+    "romaji": "Watashi wa rokuji ni okimasen deshita.",
+    "kana": "わたしは ろくじに おきませんでした。",
+    "kanji": "私は六時に起きませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je me suis réveillé à six heures.",
+      "Je ne me suis pas réveillé à huit heures.",
+      "Je ne me réveille pas à six heures."
+    ]
+  },
+  {
+    "id": "PB9041",
+    "fr": "Je ne suis pas rentré chez moi.",
+    "romaji": "Watashi wa uchi ni kaerimasen deshita.",
+    "kana": "わたしは うちに かえりませんでした。",
+    "kanji": "私は家に帰りませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je suis rentré chez moi.",
+      "Je ne rentre pas chez moi.",
+      "Je ne suis pas rentré à l’hôtel."
+    ]
+  },
+  {
+    "id": "PB9042",
+    "fr": "Tanaka n’est pas venu.",
+    "romaji": "Tanaka-san wa kimasen deshita.",
+    "kana": "たなかさんは きませんでした。",
+    "kanji": "田中さんは来ませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Tanaka est venu.",
+      "Tanaka ne vient pas.",
+      "Sakura n’est pas venue."
+    ]
+  },
+  {
+    "id": "PB9043",
+    "fr": "Elle n’a pas écrit son nom.",
+    "romaji": "Kanojo wa namae o kakimasen deshita.",
+    "kana": "かのじょは なまえを かきませんでした。",
+    "kanji": "彼女は名前を書きませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Elle a écrit son nom.",
+      "Elle n’a pas lu son nom.",
+      "Il n’a pas écrit son nom."
+    ]
+  },
+  {
+    "id": "PB9044",
+    "fr": "Nous n’avons pas dormi dans la maison de Nezuko.",
+    "romaji": "Watashitachi wa Nezuko no ie de nemasen deshita.",
+    "kana": "わたしたちは ネズコの いえで ねませんでした。",
+    "kanji": "私たちはネズコの家で寝ませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Nous avons dormi dans la maison de Nezuko.",
+      "Nous n’avons pas dormi dans la maison de Naruto.",
+      "Nous n’avons pas mangé dans la maison de Nezuko."
+    ]
+  },
+  {
+    "id": "PB9045",
+    "fr": "Vous n’avez pas regardé d’animé célèbre.",
+    "romaji": "Anatatachi wa yuumei na anime o mimasen deshita.",
+    "kana": "あなたたちは ゆうめいな アニメを みませんでした。",
+    "kanji": "あなたたちは有名なアニメを見ませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Vous avez regardé un animé célèbre.",
+      "Vous n’avez pas regardé de film célèbre.",
+      "Vous ne regardez pas d’animé célèbre."
+    ]
+  },
+  {
+    "id": "PB9046",
+    "fr": "Elle n’a pas bu de café.",
+    "romaji": "Kanojo wa koohii o nomimasen deshita.",
+    "kana": "かのじょは コーヒーを のみませんでした。",
+    "kanji": "彼女はコーヒーを飲みませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Elle a bu du café.",
+      "Elle n’a pas bu de lait.",
+      "Elle ne boit pas de café."
+    ]
+  },
+  {
+    "id": "PB9047",
+    "fr": "Je n’ai pas fait mes devoirs.",
+    "romaji": "Watashi wa shukudai o shimasen deshita.",
+    "kana": "わたしは しゅくだいを しませんでした。",
+    "kanji": "私は宿題をしませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "J’ai fait mes devoirs.",
+      "Je ne fais pas mes devoirs.",
+      "Je n’ai pas fait la cuisine."
+    ]
+  },
+  {
+    "id": "PB9048",
+    "fr": "Naruto n’a pas travaillé à Tokyo.",
+    "romaji": "Naruto wa Toukyou de hatarakimasen deshita.",
+    "kana": "ナルトは とうきょうで はたらきませんでした。",
+    "kanji": "ナルトは東京で働きませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Naruto a travaillé à Tokyo.",
+      "Naruto n’a pas travaillé à Osaka.",
+      "Naruto ne travaille pas à Tokyo."
+    ]
+  },
+  {
+    "id": "PB9049",
+    "fr": "Sasuke et Naruto vont à l’école.",
+    "romaji": "Sasuke to Naruto wa gakkou ni ikimasu.",
+    "kana": "サスケと ナルトは がっこうに いきます。",
+    "kanji": "サスケとナルトは学校に行きます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Sasuke et Naruto vont au restaurant.",
+      "Sasuke et Sakura vont à l’école.",
+      "Sasuke et Naruto sont à l’école."
+    ]
+  },
+  {
+    "id": "PB9050",
+    "fr": "Je mange des onigiri et du poisson.",
+    "romaji": "Watashi wa onigiri to sakana o tabemasu.",
+    "kana": "わたしは おにぎりと さかなを たべます。",
+    "kanji": "私はおにぎりと魚を食べます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je mange des onigiri et de la viande.",
+      "Je mange du poisson et du pain.",
+      "Je ne mange ni onigiri ni poisson."
+    ]
+  },
+  {
+    "id": "PB9051",
+    "fr": "Luffy, Zoro et Sanji se battent au restaurant.",
+    "romaji": "Rufi to Zoro to Sanji wa resutoran de tatakaimasu.",
+    "kana": "ルフィと ゾロと サンジは レストランで たたかいます。",
+    "kanji": "ルフィとゾロとサンジはレストランで戦います。",
+    "course": 9,
+    "wrongAnswers": [
+      "Luffy, Zoro et Nami se battent au restaurant.",
+      "Luffy, Zoro et Sanji se battent à l’école.",
+      "Luffy, Zoro et Sanji mangent au restaurant."
+    ]
+  },
+  {
+    "id": "PB9052",
+    "fr": "Edward travaille à Tokyo et à Osaka.",
+    "romaji": "Edowaado wa Toukyou to Oosaka de hatarakimasu.",
+    "kana": "エドワードは とうきょうと おおさかで はたらきます。",
+    "kanji": "エドワードは東京と大阪で働きます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Edward travaille à Tokyo et à Nagoya.",
+      "Edward étudie à Tokyo et à Osaka.",
+      "Edward n’a pas travaillé à Tokyo et à Osaka."
+    ]
+  },
+  {
+    "id": "PB9053",
+    "fr": "Mon père et ma mère travaillent à l’hôpital.",
+    "romaji": "Otousan to okaasan wa byouin de hatarakimasu.",
+    "kana": "おとうさんと おかあさんは びょういんで はたらきます。",
+    "kanji": "お父さんとお母さんは病院で働きます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Mon père et ma mère travaillent à l’école.",
+      "Mon père et mon grand-père travaillent à l’hôpital.",
+      "Mon père et ma mère étudient à l’hôpital."
+    ]
+  },
+  {
+    "id": "PB9054",
+    "fr": "Nami et Sakura boivent du café au parc.",
+    "romaji": "Nami to Sakura wa kouen de koohii o nomimasu.",
+    "kana": "ナミと サクラは こうえんで コーヒーを のみます。",
+    "kanji": "ナミとサクラは公園でコーヒーを飲みます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Nami et Sakura boivent du lait au parc.",
+      "Nami et Sakura boivent du café à l’école.",
+      "Nami et Sakura ont bu du café au parc."
+    ]
+  },
+  {
+    "id": "PB9055",
+    "fr": "Hier, j’ai acheté du pain et du lait.",
+    "romaji": "Watashi wa kinou pan to gyuunyuu o kaimashita.",
+    "kana": "わたしは きのう パンと ぎゅうにゅうを かいました。",
+    "kanji": "私は昨日パンと牛乳を買いました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Hier, j’ai acheté du pain et du poisson.",
+      "Hier, je n’ai pas acheté de pain ni de lait.",
+      "Aujourd’hui, j’achète du pain et du lait."
+    ]
+  },
+  {
+    "id": "PB9056",
+    "fr": "Je mange des ramens avec un ami.",
+    "romaji": "Watashi wa tomodachi to raamen o tabemasu.",
+    "kana": "わたしは ともだちと ラーメンを たべます。",
+    "kanji": "私は友達とラーメンを食べます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je mange des ramens avec ma famille.",
+      "Je mange des ramens seul.",
+      "Je mange des sushis avec un ami."
+    ]
+  },
+  {
+    "id": "PB9057",
+    "fr": "Il rentre à la maison avec sa famille.",
+    "romaji": "Kare wa kazoku to uchi ni kaerimasu.",
+    "kana": "かれは かぞくと うちに かえります。",
+    "kanji": "彼は家族と家に帰ります。",
+    "course": 9,
+    "wrongAnswers": [
+      "Il rentre à la maison avec un ami.",
+      "Il rentre à l’école avec sa famille.",
+      "Il est rentré à la maison avec sa famille."
+    ]
+  },
+  {
+    "id": "PB9058",
+    "fr": "Sakura est allée au parc avec Naruto.",
+    "romaji": "Sakura wa Naruto to kouen ni ikimashita.",
+    "kana": "サクラは ナルトと こうえんに いきました。",
+    "kanji": "サクラはナルトと公園に行きました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Sakura est allée au parc avec Sasuke.",
+      "Sakura est allée à l’école avec Naruto.",
+      "Sakura n’est pas allée au parc avec Naruto."
+    ]
+  },
+  {
+    "id": "PB9059",
+    "fr": "J’ai regardé un film avec ma famille.",
+    "romaji": "Watashi wa kazoku to eiga o mimashita.",
+    "kana": "わたしは かぞくと えいがを みました。",
+    "kanji": "私は家族と映画を見ました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Je n’ai pas regardé de film avec ma famille.",
+      "J’ai regardé un film avec un ami.",
+      "J’ai regardé la télévision avec ma famille."
+    ]
+  },
+  {
+    "id": "PB9060",
+    "fr": "Il n’a pas étudié avec son ami.",
+    "romaji": "Kare wa tomodachi to benkyou shimasen deshita.",
+    "kana": "かれは ともだちと べんきょうしませんでした。",
+    "kanji": "彼は友達と勉強しませんでした。",
+    "course": 9,
+    "wrongAnswers": [
+      "Il a étudié avec son ami.",
+      "Il n’a pas étudié avec sa famille.",
+      "Il n’a pas mangé avec son ami."
+    ]
+  },
+  {
+    "id": "PB9061",
+    "fr": "Naruto joue au parc avec son ami.",
+    "romaji": "Naruto wa tomodachi to kouen de asobimasu.",
+    "kana": "ナルトは ともだちと こうえんで あそびます。",
+    "kanji": "ナルトは友達と公園で遊びます。",
+    "course": 9,
+    "wrongAnswers": [
+      "Naruto joue au parc avec Sakura.",
+      "Naruto joue à l’école avec son ami.",
+      "Naruto a joué au parc avec son ami."
+    ]
+  },
+  {
+    "id": "PB9062",
+    "fr": "Elle a parlé avec le professeur.",
+    "romaji": "Kanojo wa sensei to hanashimashita.",
+    "kana": "かのじょは せんせいと はなしました。",
+    "kanji": "彼女は先生と話しました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Elle n’a pas parlé avec le professeur.",
+      "Elle a parlé avec l’étudiant.",
+      "Elle parle avec le professeur."
+    ]
+  },
+  {
+    "id": "PB9063",
+    "fr": "Hier, j’ai mangé des ramens avec Tanaka.",
+    "romaji": "Watashi wa kinou Tanaka-san to raamen o tabemashita.",
+    "kana": "わたしは きのう たなかさんと ラーメンを たべました。",
+    "kanji": "私は昨日田中さんとラーメンを食べました。",
+    "course": 9,
+    "wrongAnswers": [
+      "Hier, je n’ai pas mangé de ramens avec Tanaka.",
+      "Hier, j’ai mangé des sushis avec Tanaka.",
+      "Aujourd’hui, je mange des ramens avec Tanaka."
+    ]
   }
 ];
  window.JAPONAIS_PHRASE_BANK = Object.freeze(phrases.map(p => Object.freeze({...p,wrongAnswers:Object.freeze(p.wrongAnswers)})));
- window.JAPONAIS_PHRASE_BANK_STATS = Object.freeze({total:phrases.length,perCourse:Object.freeze(Object.fromEntries([1,2,3,4,5,6,7,8].map(c=>[c,phrases.filter(p=>p.course===c).length])))});
+ window.JAPONAIS_PHRASE_BANK_STATS = Object.freeze({total:phrases.length,perCourse:Object.freeze(Object.fromEntries([1,2,3,4,5,6,7,8,9].map(c=>[c,phrases.filter(p=>p.course===c).length])))});
 })();

@@ -75,7 +75,7 @@ function addVerb(kana) {
   const stems = [], negs = [];
   if (kana.endsWith("する")) { const noun = kana.slice(0, -2); stems.push(noun + "し"); negs.push(noun + "し"); addUnit(noun); }
   else if (kana === "くる") { stems.push("き"); negs.push("こ"); }
-  else if (kana === "いく") { stems.push("い"); negs.push("いか"); }
+  else if (kana === "いく") { stems.push("いき"); negs.push("いか"); }
   else {
     if (last === "る") { stems.push(base); negs.push(base); }
     stems.push(base + (godanI[last] || "")); negs.push(base + (godanA[last] || ""));

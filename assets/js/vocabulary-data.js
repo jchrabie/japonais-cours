@@ -2385,6 +2385,62 @@ const noms = [
     id: "noms-429", kanji: "机", kana: "つくえ", romaji: "tsukue",
     signification: ["bureau", "table de travail"], categorie: "noms", cours: 6,
   },
+  {
+    id: "noms-430", kanji: "俺", kana: "おれ", romaji: "ore",
+    signification: ["je", "moi (très familier, masculin)"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-431", kanji: "あたし", kana: "あたし", romaji: "atashi",
+    signification: ["je", "moi (familier, féminin)"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-432", kanji: "君", kana: "きみ", romaji: "kimi",
+    signification: ["tu", "toi (d'un aîné vers un plus jeune, protecteur)"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-433", kanji: "お前", kana: "おまえ", romaji: "omae",
+    signification: ["toi (très familier, entre amis)"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-434", kanji: "彼女", kana: "かのじょ", romaji: "kanojo",
+    signification: ["elle","petite amie"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-435", kanji: "お兄さん", kana: "おにいさん", romaji: "oniisan",
+    signification: ["grand frère", "monsieur (jeune homme, 20 à 40 ans)"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-436", kanji: "お姉さん", kana: "おねえさん", romaji: "oneesan",
+    signification: ["grande sœur", "madame (jeune femme, 20 à 40 ans)"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-437", kanji: "お母さん", kana: "おかあさん", romaji: "okaasan",
+    signification: ["mère (forme courante)", "madame (la cinquantaine)"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-438", kanji: "おじいさん", kana: "おじいさん", romaji: "ojiisan",
+    signification: ["grand-père", "monsieur âgé"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-439", kanji: "おばあさん", kana: "おばあさん", romaji: "obaasan",
+    signification: ["grand-mère", "madame âgée"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-440", kanji: "テレビ", kana: "テレビ", romaji: "terebi",
+    signification: ["télévision"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-441", kanji: "昨日", kana: "きのう", romaji: "kinou",
+    signification: ["hier"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-442", kanji: "家族", kana: "かぞく", romaji: "kazoku",
+    signification: ["famille"], categorie: "noms", cours: 9,
+  },
+  {
+    id: "noms-443", kanji: "名前", kana: "なまえ", romaji: "namae",
+    signification: ["nom", "prénom"], categorie: "noms", cours: 9,
+  },
 ];
 
 const verbes = [
