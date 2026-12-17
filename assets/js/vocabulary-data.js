@@ -649,6 +649,36 @@ const adj = [
     categorie: "adjectifs",
     typeAdjectif: "な",
   },
+  {
+    id: "adj-073",
+    kanji: "若い",
+    kana: "わかい",
+    romaji: "wakai",
+    signification: ["jeune"],
+    categorie: "adjectifs",
+    typeAdjectif: "い",
+    cours: 10,
+  },
+  {
+    id: "adj-074",
+    kanji: "遠い",
+    kana: "とおい",
+    romaji: "tooi",
+    signification: ["loin","éloigné"],
+    categorie: "adjectifs",
+    typeAdjectif: "い",
+    cours: 10,
+  },
+  {
+    id: "adj-075",
+    kanji: "馬鹿",
+    kana: "ばか",
+    romaji: "baka",
+    signification: ["bête","idiot"],
+    categorie: "adjectifs",
+    typeAdjectif: "な",
+    cours: 10,
+  },
 ];
 
 const noms = [
@@ -2441,6 +2471,82 @@ const noms = [
     id: "noms-443", kanji: "名前", kana: "なまえ", romaji: "namae",
     signification: ["nom", "prénom"], categorie: "noms", cours: 9,
   },
+  {
+    id: "noms-444", kanji: "卵", kana: "たまご", romaji: "tamago",
+    signification: ["œuf"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-445", kanji: "ノート", kana: "ノート", romaji: "nooto",
+    signification: ["cahier"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-446", kanji: "テスト", kana: "テスト", romaji: "tesuto",
+    signification: ["test","examen"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-447", kanji: "ペン", kana: "ペン", romaji: "pen",
+    signification: ["stylo"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-448", kanji: "喫茶店", kana: "きっさてん", romaji: "kissaten",
+    signification: ["café (salon de thé)"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-449", kanji: "スーパー", kana: "スーパー", romaji: "suupaa",
+    signification: ["supermarché"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-450", kanji: "父", kana: "ちち", romaji: "chichi",
+    signification: ["(mon) père (en parlant de sa propre famille)"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-451", kanji: "母", kana: "はは", romaji: "haha",
+    signification: ["(ma) mère (en parlant de sa propre famille)"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-452", kanji: "図書館", kana: "としょかん", romaji: "toshokan",
+    signification: ["bibliothèque"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-453", kanji: "新聞", kana: "しんぶん", romaji: "shinbun",
+    signification: ["journal"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-454", kanji: "海", kana: "うみ", romaji: "umi",
+    signification: ["mer"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-455", kanji: "田舎", kana: "いなか", romaji: "inaka",
+    signification: ["campagne"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-456", kanji: "ベッド", kana: "ベッド", romaji: "beddo",
+    signification: ["lit"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-457", kanji: "飛行機", kana: "ひこうき", romaji: "hikouki",
+    signification: ["avion"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-458", kanji: "所", kana: "ところ", romaji: "tokoro",
+    signification: ["endroit","lieu"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-459", kanji: "神社", kana: "じんじゃ", romaji: "jinja",
+    signification: ["sanctuaire (shintô)"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-460", kanji: "コンビニ", kana: "コンビニ", romaji: "konbini",
+    signification: ["supérette (konbini)"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-461", kanji: "イケメン", kana: "イケメン", romaji: "ikemen",
+    signification: ["beau garçon"], categorie: "noms", cours: 10,
+  },
+  {
+    id: "noms-462", kanji: "京都", kana: "きょうと", romaji: "Kyouto",
+    signification: ["Kyoto"], categorie: "noms", cours: 10,
+  },
 ];
 
 const verbes = [
@@ -3021,6 +3127,21 @@ const verbes = [
     id: "verbes-110", kanji: "笑う", kana: "わらう", romaji: "warau",
     signification: ["sourire", "rire"], categorie: "verbes",
     formePolie: "笑います (waraimasu)", kanaPolie: "わらいます", cours: 8,
+  },
+  {
+    id: "verbes-111", kanji: "練習する", kana: "れんしゅうする", romaji: "renshuu suru",
+    signification: ["s'entraîner","pratiquer"], categorie: "verbes",
+    formePolie: "練習します (renshuu shimasu)", kanaPolie: "れんしゅうします", cours: 10,
+  },
+  {
+    id: "verbes-112", kanji: "忘れる", kana: "わすれる", romaji: "wasureru",
+    signification: ["oublier"], categorie: "verbes",
+    formePolie: "忘れます (wasuremasu)", kanaPolie: "わすれます", cours: 10,
+  },
+  {
+    id: "verbes-113", kanji: "勝つ", kana: "かつ", romaji: "katsu",
+    signification: ["gagner","battre (quelqu'un : に)"], categorie: "verbes",
+    formePolie: "勝ちます (kachimasu)", kanaPolie: "かちます", cours: 10,
   },
 ];
 

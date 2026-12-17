@@ -1,4 +1,4 @@
-/* Catalogue de progression construit à partir des fiches et supports des cours 1 à 9.
+/* Catalogue de progression construit à partir des fiches et supports des cours 1 à 10.
  * Les cours proposés dans l'interface sont uniquement ceux dont le contenu est disponible.
  * vocabularyCourses = cours dans lesquels le mot est enseigné ou pratiqué.
  * Le tableau du glossaire n'affiche que le premier cours (le plus petit numéro).
@@ -15,7 +15,8 @@
     { id: 6, label: "Cours 6", title: "Dire l’heure et utiliser ある / いる : localisation, possession et existence" },
     { id: 7, label: "Cours 7", title: "Mots de position, の et に : lieu, moment et destination" },
     { id: 8, label: "Cours 8", title: "La particule で, les adverbes et « aimer faire » (〜のが すき)" },
-    { id: 9, label: "Cours 9", title: "Les pronoms personnels, le passé poli (ました) et la particule と" }
+    { id: 9, label: "Cours 9", title: "Les pronoms personnels, le passé poli (ました) et la particule と" },
+    { id: 10, label: "Cours 10", title: "La particule と (et / avec), や et le passé des adjectifs (かった / でした)" }
   ];
 
   const vocabularyCourses = {};
@@ -137,6 +138,29 @@
     "verbes-032","verbes-033","verbes-039","verbes-040","verbes-042","verbes-047","verbes-102","verbes-103",
     "verbes-109"
   ], 9);
+
+  // Cours 10 : と (et / avec), や (liste non complète), passé des adjectifs en い (かった / くなかった) et en な (でした / じゃなかった), けど et から (vidéo).
+  addCourses([
+    "adj-001","adj-003","adj-006","adj-007","adj-008","adj-009","adj-010","adj-011",
+    "adj-012","adj-013","adj-014","adj-015","adj-016","adj-017","adj-018","adj-019",
+    "adj-020","adj-022","adj-024","adj-028","adj-032","adj-033","adj-035","adj-036",
+    "adj-038","adj-040","adj-042","adj-044","adj-045","adj-046","adj-048","adj-050",
+    "adj-051","adj-058","adj-061","adj-070","adj-073","adj-074","adj-075","noms-004",
+    "noms-005","noms-008","noms-010","noms-011","noms-012","noms-013","noms-016","noms-017",
+    "noms-018","noms-019","noms-020","noms-023","noms-025","noms-026","noms-030","noms-033",
+    "noms-038","noms-041","noms-043","noms-047","noms-048","noms-060","noms-061","noms-062",
+    "noms-064","noms-065","noms-067","noms-069","noms-071","noms-072","noms-084","noms-085",
+    "noms-102","noms-104","noms-105","noms-106","noms-114","noms-124","noms-128","noms-132",
+    "noms-141","noms-144","noms-146","noms-155","noms-170","noms-188","noms-189","noms-194",
+    "noms-195","noms-197","noms-200","noms-403","noms-404","noms-407","noms-410","noms-413",
+    "noms-415","noms-416","noms-421","noms-422","noms-427","noms-429","noms-434","noms-437",
+    "noms-441","noms-444","noms-445","noms-446","noms-447","noms-448","noms-449","noms-450",
+    "noms-451","noms-452","noms-453","noms-454","noms-455","noms-456","noms-457","noms-458",
+    "noms-459","noms-460","noms-461","noms-462","verbes-001","verbes-002","verbes-003","verbes-004",
+    "verbes-005","verbes-006","verbes-008","verbes-013","verbes-016","verbes-032","verbes-033","verbes-034",
+    "verbes-042","verbes-053","verbes-054","verbes-101","verbes-102","verbes-103","verbes-105","verbes-109",
+    "verbes-111","verbes-112","verbes-113"
+  ], 10);
 
   const grammarConceptCourses = {
     "copula-noun": [1],

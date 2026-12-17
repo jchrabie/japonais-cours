@@ -6254,8 +6254,1386 @@
       "Hier, j’ai mangé des sushis avec Tanaka.",
       "Aujourd’hui, je mange des ramens avec Tanaka."
     ]
+  },
+  {
+    "id": "PB10001",
+    "fr": "Il y a un chat et un chien.",
+    "romaji": "Neko to inu ga imasu.",
+    "kana": "ねこと いぬが います。",
+    "kanji": "猫と犬がいます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Il y a un chat et un poisson.",
+      "Il n’y a pas de chat ni de chien.",
+      "Il y avait un chat et un chien."
+    ]
+  },
+  {
+    "id": "PB10002",
+    "fr": "Sasuke ne mange pas de pain ni d’œufs.",
+    "romaji": "Sasuke wa pan to tamago o tabemasen.",
+    "kana": "サスケは パンと たまごを たべません。",
+    "kanji": "サスケはパンと卵を食べません。",
+    "course": 10,
+    "wrongAnswers": [
+      "Sasuke mange du pain et des œufs.",
+      "Sasuke ne mange pas de pain ni de viande.",
+      "Sasuke n’a pas mangé de pain ni d’œufs."
+    ]
+  },
+  {
+    "id": "PB10003",
+    "fr": "Il y a un livre et un cahier.",
+    "romaji": "Hon to nooto ga arimasu.",
+    "kana": "ほんと ノートが あります。",
+    "kanji": "本とノートがあります。",
+    "course": 10,
+    "wrongAnswers": [
+      "Il y a un livre et un stylo.",
+      "Il n’y a pas de livre ni de cahier.",
+      "Il y a un cahier mais pas de livre."
+    ]
+  },
+  {
+    "id": "PB10004",
+    "fr": "Bakugo et Deku ont étudié à l’école.",
+    "romaji": "Bakugoo to Deku wa gakkou de benkyou shimashita.",
+    "kana": "バクゴーと デクは がっこうで べんきょうしました。",
+    "kanji": "バクゴーとデクは学校で勉強しました。",
+    "course": 10,
+    "wrongAnswers": [
+      "Bakugo et Deku étudient à l’école.",
+      "Bakugo et Deku n’ont pas étudié à l’école.",
+      "Bakugo et Deku ont mangé à l’école."
+    ]
+  },
+  {
+    "id": "PB10005",
+    "fr": "Happy mange entre autres du poisson et des légumes.",
+    "romaji": "Happii wa sakana ya yasai o taberu.",
+    "kana": "ハッピーは さかなや やさいを たべる。",
+    "kanji": "ハッピーは魚や野菜を食べる。",
+    "course": 10,
+    "wrongAnswers": [
+      "Happy ne mange pas de poisson ni de légumes.",
+      "Happy mange entre autres de la viande et des légumes.",
+      "Happy a mangé entre autres du poisson et des légumes."
+    ]
+  },
+  {
+    "id": "PB10006",
+    "fr": "J’achète du pain, de la viande et des œufs.",
+    "romaji": "Pan to niku to tamago o kau.",
+    "kana": "パンと にくと たまごを かう。",
+    "kanji": "パンと肉と卵を買う。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’achète du pain, du poisson et des œufs.",
+      "Je n’achète pas de pain, de viande ni d’œufs.",
+      "J’achète entre autres du pain, de la viande et des œufs."
+    ]
+  },
+  {
+    "id": "PB10007",
+    "fr": "J’achète entre autres du pain, de la viande et des œufs.",
+    "romaji": "Pan ya niku ya tamago o kau.",
+    "kana": "パンや にくや たまごを かう。",
+    "kanji": "パンや肉や卵を買う。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’achète entre autres du pain, du poisson et des œufs.",
+      "Je n’achète pas de pain, de viande ni d’œufs.",
+      "J’ai acheté entre autres du pain, de la viande et des œufs."
+    ]
+  },
+  {
+    "id": "PB10008",
+    "fr": "Je mange, entre autres, des sushis et des ramens.",
+    "romaji": "Sushi ya raamen o tabemasu.",
+    "kana": "すしや ラーメンを たべます。",
+    "kanji": "寿司やラーメンを食べます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je mange, entre autres, des sushis et de la viande.",
+      "Je ne mange pas de sushis ni de ramens.",
+      "J’ai mangé, entre autres, des sushis et des ramens."
+    ]
+  },
+  {
+    "id": "PB10009",
+    "fr": "Je lis entre autres des mangas et des livres.",
+    "romaji": "Manga ya hon o yomimasu.",
+    "kana": "まんがや ほんを よみます。",
+    "kanji": "漫画や本を読みます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je lis entre autres des journaux et des livres.",
+      "Je ne lis pas de mangas ni de livres.",
+      "J’ai lu entre autres des mangas et des livres."
+    ]
+  },
+  {
+    "id": "PB10010",
+    "fr": "Je vais à Tokyo avec Sakura.",
+    "romaji": "Watashi wa Sakura to Toukyou ni ikimasu.",
+    "kana": "わたしは さくらと とうきょうに いきます。",
+    "kanji": "私はサクラと東京に行きます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je vais à Kyoto avec Sakura.",
+      "Je ne vais pas à Tokyo avec Sakura.",
+      "Je suis allé à Tokyo avec Sakura."
+    ]
+  },
+  {
+    "id": "PB10011",
+    "fr": "Naruto n’a pas mangé avec Kakashi.",
+    "romaji": "Naruto wa Kakashi to tabemasen deshita.",
+    "kana": "なるとは カカシと たべませんでした。",
+    "kanji": "ナルトはカカシと食べませんでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Naruto a mangé avec Kakashi.",
+      "Naruto ne mange pas avec Kakashi.",
+      "Naruto n’a pas bu avec Kakashi."
+    ]
+  },
+  {
+    "id": "PB10012",
+    "fr": "Je ne rentre pas avec mon ami.",
+    "romaji": "Tomodachi to kaerimasen.",
+    "kana": "ともだちと かえりません。",
+    "kanji": "友達と帰りません。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je rentre avec mon ami.",
+      "Je ne suis pas rentré avec mon ami.",
+      "Je ne vais pas avec mon ami."
+    ]
+  },
+  {
+    "id": "PB10013",
+    "fr": "J’ai parlé avec ma mère.",
+    "romaji": "Okaasan to hanashimashita.",
+    "kana": "おかあさんと はなしました。",
+    "kanji": "お母さんと話しました。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’ai parlé avec mon père.",
+      "Je parle avec ma mère.",
+      "Je n’ai pas parlé avec ma mère."
+    ]
+  },
+  {
+    "id": "PB10014",
+    "fr": "Je mange du pain et des œufs.",
+    "romaji": "Pan to tamago o tabemasu.",
+    "kana": "パンと たまごを たべます。",
+    "kanji": "パンと卵を食べます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je mange du pain et de la viande.",
+      "Je ne mange pas de pain ni d’œufs.",
+      "Je mange entre autres du pain et des œufs."
+    ]
+  },
+  {
+    "id": "PB10015",
+    "fr": "Je vais à l’école avec Naruto.",
+    "romaji": "Naruto to gakkou ni ikimasu.",
+    "kana": "なるとと がっこうに いきます。",
+    "kanji": "ナルトと学校に行きます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je vais à la gare avec Naruto.",
+      "Je ne vais pas à l’école avec Naruto.",
+      "Je vais à l’école avec Sakura."
+    ]
+  },
+  {
+    "id": "PB10016",
+    "fr": "Il y a un livre et un stylo.",
+    "romaji": "Hon to pen ga arimasu.",
+    "kana": "ほんと ペンが あります。",
+    "kanji": "本とペンがあります。",
+    "course": 10,
+    "wrongAnswers": [
+      "Il y a un livre et un cahier.",
+      "Il n’y a pas de livre ni de stylo.",
+      "Il y a un stylo mais pas de livre."
+    ]
+  },
+  {
+    "id": "PB10017",
+    "fr": "J’ai parlé avec Sakura.",
+    "romaji": "Sakura to hanashimashita.",
+    "kana": "さくらと はなしました。",
+    "kanji": "サクラと話しました。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’ai parlé avec Naruto.",
+      "Je n’ai pas parlé avec Sakura.",
+      "Je parle avec Sakura."
+    ]
+  },
+  {
+    "id": "PB10018",
+    "fr": "Ken et moi regardons un film.",
+    "romaji": "Watashi to Ken wa eiga o mimasu.",
+    "kana": "わたしと けんは えいがを みます。",
+    "kanji": "私とケンは映画を見ます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ken et moi ne regardons pas de film.",
+      "Ken et moi avons regardé un film.",
+      "Ken et moi lisons un livre."
+    ]
+  },
+  {
+    "id": "PB10019",
+    "fr": "J’étudie avec Ken.",
+    "romaji": "Watashi wa Ken to benkyou shimasu.",
+    "kana": "わたしは けんと べんきょうします。",
+    "kanji": "私はケンと勉強します。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je n’étudie pas avec Ken.",
+      "J’ai étudié avec Ken.",
+      "Je mange avec Ken."
+    ]
+  },
+  {
+    "id": "PB10020",
+    "fr": "Tanaka et Yumi vont à l’école.",
+    "romaji": "Tanaka to Yumi wa gakkou ni ikimasu.",
+    "kana": "たなかと ゆみは がっこうに いきます。",
+    "kanji": "田中とゆみは学校に行きます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Tanaka et Yumi rentrent de l’école.",
+      "Tanaka et Yumi ne vont pas à l’école.",
+      "Tanaka et Yumi sont allés à l’école."
+    ]
+  },
+  {
+    "id": "PB10021",
+    "fr": "Tanaka va à l’école avec Yumi.",
+    "romaji": "Tanaka wa Yumi to gakkou ni ikimasu.",
+    "kana": "たなかは ゆみと がっこうに いきます。",
+    "kanji": "田中はゆみと学校に行きます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Tanaka ne va pas à l’école avec Yumi.",
+      "Tanaka va à la gare avec Yumi.",
+      "Tanaka est allé à l’école avec Yumi."
+    ]
+  },
+  {
+    "id": "PB10022",
+    "fr": "Avec Ken, j’achète entre autres du pain, de la viande et des œufs.",
+    "romaji": "Ken to, pan ya niku ya tamago o kaimasu.",
+    "kana": "けんと、パンや にくや たまごを かいます。",
+    "kanji": "ケンと、パンや肉や卵を買います。",
+    "course": 10,
+    "wrongAnswers": [
+      "Avec Ken, j’achète entre autres du pain, du poisson et des œufs.",
+      "Avec Ken, je n’achète pas de pain, de viande ni d’œufs.",
+      "Avec Ken, j’ai acheté entre autres du pain, de la viande et des œufs."
+    ]
+  },
+  {
+    "id": "PB10023",
+    "fr": "Naruto et Sasuke ne boivent pas de café.",
+    "romaji": "Naruto to Sasuke wa koohii o nomimasen.",
+    "kana": "なるとと サスケは コーヒーを のみません。",
+    "kanji": "ナルトとサスケはコーヒーを飲みません。",
+    "course": 10,
+    "wrongAnswers": [
+      "Naruto et Sasuke boivent du café.",
+      "Naruto et Sasuke ne boivent pas d’eau.",
+      "Naruto et Sasuke n’ont pas bu de café."
+    ]
+  },
+  {
+    "id": "PB10024",
+    "fr": "Je suis allé à Tokyo avec Sakura.",
+    "romaji": "Sakura to Toukyou ni ikimashita.",
+    "kana": "さくらと とうきょうに いきました。",
+    "kanji": "サクラと東京に行きました。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je ne suis pas allé à Tokyo avec Sakura.",
+      "Je suis allé à Tokyo avec Naruto.",
+      "Je suis rentré à Tokyo avec Sakura."
+    ]
+  },
+  {
+    "id": "PB10025",
+    "fr": "Il y a un livre et un cahier sur le bureau.",
+    "romaji": "Tsukue no ue ni hon to nooto ga arimasu.",
+    "kana": "つくえの うえに ほんと ノートが あります。",
+    "kanji": "机の上に本とノートがあります。",
+    "course": 10,
+    "wrongAnswers": [
+      "Il y a un livre et un cahier sous le bureau.",
+      "Il y a un livre et un stylo sur le bureau.",
+      "Il n’y a pas de livre ni de cahier sur le bureau."
+    ]
+  },
+  {
+    "id": "PB10026",
+    "fr": "Je ne suis pas rentré avec mon ami.",
+    "romaji": "Tomodachi to kaerimasen deshita.",
+    "kana": "ともだちと かえりませんでした。",
+    "kanji": "友達と帰りませんでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je suis rentré avec mon ami.",
+      "Je ne rentre pas avec mon ami.",
+      "Je ne suis pas allé avec mon ami."
+    ]
+  },
+  {
+    "id": "PB10027",
+    "fr": "Il y a un chien et un chat dans le parc.",
+    "romaji": "Kouen ni inu to neko ga imasu.",
+    "kana": "こうえんに いぬと ねこが います。",
+    "kanji": "公園に犬と猫がいます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Il y a un chien et un chat dans la chambre.",
+      "Il n’y a pas de chien ni de chat dans le parc.",
+      "Il y a un chien et un poisson dans le parc."
+    ]
+  },
+  {
+    "id": "PB10028",
+    "fr": "J’ai regardé un film avec Kakashi.",
+    "romaji": "Kakashi to eiga o mimashita.",
+    "kana": "カカシと えいがを みました。",
+    "kanji": "カカシと映画を見ました。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je regarde un film avec Kakashi.",
+      "J’ai regardé un film avec Naruto.",
+      "Je n’ai pas regardé de film avec Kakashi."
+    ]
+  },
+  {
+    "id": "PB10029",
+    "fr": "J’ai parlé avec M. Tanaka au café.",
+    "romaji": "Kissaten de Tanaka-san to hanashimashita.",
+    "kana": "きっさてんで たなかさんと はなしました。",
+    "kanji": "喫茶店で田中さんと話しました。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’ai parlé avec M. Tanaka à la gare.",
+      "Je parle avec M. Tanaka au café.",
+      "Je n’ai pas parlé avec M. Tanaka au café."
+    ]
+  },
+  {
+    "id": "PB10030",
+    "fr": "J’achète des légumes et de la viande au supermarché.",
+    "romaji": "Suupaa de yasai to niku o kaimasu.",
+    "kana": "スーパーで やさいと にくを かいます。",
+    "kanji": "スーパーで野菜と肉を買います。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’achète des légumes et du poisson au supermarché.",
+      "Je mange des légumes et de la viande au supermarché.",
+      "J’ai acheté des légumes et de la viande au supermarché."
+    ]
+  },
+  {
+    "id": "PB10031",
+    "fr": "Mon père et ma mère travaillent à la banque.",
+    "romaji": "Chichi to haha wa ginkou de hatarakimasu.",
+    "kana": "ちちと ははは ぎんこうで はたらきます。",
+    "kanji": "父と母は銀行で働きます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Mon père et ma mère travaillent à l’école.",
+      "Mon père et ma mère ne travaillent pas à la banque.",
+      "Mon père et ma mère vont à la banque."
+    ]
+  },
+  {
+    "id": "PB10032",
+    "fr": "J’écoute de la musique avec Deku.",
+    "romaji": "Deku to ongaku o kikimasu.",
+    "kana": "デクと おんがくを ききます。",
+    "kanji": "デクと音楽を聞きます。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’ai écouté de la musique avec Deku.",
+      "J’écoute de la musique avec Bakugo.",
+      "Je n’écoute pas de musique avec Deku."
+    ]
+  },
+  {
+    "id": "PB10033",
+    "fr": "Je lis le journal et des livres à la bibliothèque.",
+    "romaji": "Toshokan de shinbun to hon o yomimasu.",
+    "kana": "としょかんで しんぶんと ほんを よみます。",
+    "kanji": "図書館で新聞と本を読みます。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je lis le journal et des livres à la maison.",
+      "Je lis le journal et des mangas à la bibliothèque.",
+      "J’ai lu le journal et des livres à la bibliothèque."
+    ]
+  },
+  {
+    "id": "PB10034",
+    "fr": "Je n’ai pas étudié le japonais avec Naruto.",
+    "romaji": "Naruto to nihongo o benkyou shimasen deshita.",
+    "kana": "なるとと にほんごを べんきょうしませんでした。",
+    "kanji": "ナルトと日本語を勉強しませんでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’ai étudié le japonais avec Naruto.",
+      "Je n’ai pas étudié le japonais avec Sakura.",
+      "Je n’étudie pas le japonais avec Naruto."
+    ]
+  },
+  {
+    "id": "PB10035",
+    "fr": "J’ai nagé dans la mer avec lui.",
+    "romaji": "Kare to umi de oyogimashita.",
+    "kana": "かれと うみで およぎました。",
+    "kanji": "彼と海で泳ぎました。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’ai nagé dans la rivière avec lui.",
+      "Je nage dans la mer avec lui.",
+      "Je n’ai pas nagé dans la mer avec lui."
+    ]
+  },
+  {
+    "id": "PB10036",
+    "fr": "Hier, il faisait froid.",
+    "romaji": "Kinou wa samukatta desu.",
+    "kana": "きのうは さむかった です。",
+    "kanji": "昨日は寒かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Hier, il ne faisait pas froid.",
+      "Hier, il faisait chaud.",
+      "Aujourd’hui, il fait froid."
+    ]
+  },
+  {
+    "id": "PB10037",
+    "fr": "Ce livre était long.",
+    "romaji": "Kono hon wa nagakatta desu.",
+    "kana": "この ほんは ながかった です。",
+    "kanji": "この本は長かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ce livre n’était pas long.",
+      "Ce livre est long.",
+      "Ce livre était intéressant."
+    ]
+  },
+  {
+    "id": "PB10038",
+    "fr": "Le test était difficile.",
+    "romaji": "Tesuto wa muzukashikatta desu.",
+    "kana": "テストは むずかしかった です。",
+    "kanji": "テストは難しかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le test n’était pas difficile.",
+      "Le test était facile.",
+      "Le test est difficile."
+    ]
+  },
+  {
+    "id": "PB10039",
+    "fr": "Ce sac était bon marché.",
+    "romaji": "Sono kaban wa yasukatta desu.",
+    "kana": "その かばんは やすかった です。",
+    "kanji": "その鞄は安かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ce sac était cher.",
+      "Ce sac n’était pas bon marché.",
+      "Ce sac est bon marché."
+    ]
+  },
+  {
+    "id": "PB10040",
+    "fr": "Hier, il ne faisait pas froid.",
+    "romaji": "Kinou wa samukunakatta desu.",
+    "kana": "きのうは さむくなかった です。",
+    "kanji": "昨日は寒くなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Hier, il faisait froid.",
+      "Hier, il ne faisait pas chaud.",
+      "Aujourd’hui, il ne fait pas froid."
+    ]
+  },
+  {
+    "id": "PB10041",
+    "fr": "Ce film n’était pas long.",
+    "romaji": "Kono eiga wa nagakunakatta desu.",
+    "kana": "この えいがは ながくなかった です。",
+    "kanji": "この映画は長くなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ce film était long.",
+      "Ce film n’est pas long.",
+      "Ce film n’était pas intéressant."
+    ]
+  },
+  {
+    "id": "PB10042",
+    "fr": "Ces chaussures n’étaient pas chères.",
+    "romaji": "Sono kutsu wa takakunakatta desu.",
+    "kana": "その くつは たかくなかった です。",
+    "kanji": "その靴は高くなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ces chaussures étaient chères.",
+      "Ces chaussures ne sont pas chères.",
+      "Ces chaussures n’étaient pas grandes."
+    ]
+  },
+  {
+    "id": "PB10043",
+    "fr": "Cette chambre n’était pas grande.",
+    "romaji": "Kono heya wa hirokunakatta desu.",
+    "kana": "この へやは ひろくなかった です。",
+    "kanji": "この部屋は広くなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Cette chambre était grande.",
+      "Cette chambre n’est pas grande.",
+      "Cette chambre n’était pas calme."
+    ]
+  },
+  {
+    "id": "PB10044",
+    "fr": "Hier, il faisait chaud.",
+    "romaji": "Kinou wa atsukatta desu.",
+    "kana": "きのうは あつかった です。",
+    "kanji": "昨日は暑かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Hier, il faisait froid.",
+      "Hier, il ne faisait pas chaud.",
+      "Aujourd’hui, il fait chaud."
+    ]
+  },
+  {
+    "id": "PB10045",
+    "fr": "Le film n’était pas intéressant.",
+    "romaji": "Eiga wa omoshirokunakatta desu.",
+    "kana": "えいがは おもしろくなかった です。",
+    "kanji": "映画は面白くなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le film était intéressant.",
+      "Le film n’est pas intéressant.",
+      "Le film n’était pas long."
+    ]
+  },
+  {
+    "id": "PB10046",
+    "fr": "Le test n’était pas difficile.",
+    "romaji": "Tesuto wa muzukashikunakatta desu.",
+    "kana": "テストは むずかしくなかった です。",
+    "kanji": "テストは難しくなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le test était difficile.",
+      "Le test n’est pas difficile.",
+      "Le test n’était pas long."
+    ]
+  },
+  {
+    "id": "PB10047",
+    "fr": "Le voyage était bien.",
+    "romaji": "Ryokou wa yokatta desu.",
+    "kana": "りょこうは よかった です。",
+    "kanji": "旅行は良かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le voyage n’était pas bien.",
+      "Le voyage est bien.",
+      "Le voyage était long."
+    ]
+  },
+  {
+    "id": "PB10048",
+    "fr": "Ces ramens étaient délicieux.",
+    "romaji": "Kono raamen wa oishikatta desu.",
+    "kana": "この ラーメンは おいしかった です。",
+    "kanji": "このラーメンは美味しかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ces ramens n’étaient pas délicieux.",
+      "Ces ramens sont délicieux.",
+      "Ces sushis étaient délicieux."
+    ]
+  },
+  {
+    "id": "PB10049",
+    "fr": "Le voyage était amusant.",
+    "romaji": "Ryokou wa tanoshikatta desu.",
+    "kana": "りょこうは たのしかった です。",
+    "kanji": "旅行は楽しかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le voyage n’était pas amusant.",
+      "Le voyage est amusant.",
+      "Le voyage était long."
+    ]
+  },
+  {
+    "id": "PB10050",
+    "fr": "Ces ramens n’étaient pas délicieux.",
+    "romaji": "Kono raamen wa oishikunakatta desu.",
+    "kana": "この ラーメンは おいしくなかった です。",
+    "kanji": "このラーメンは美味しくなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ces ramens étaient délicieux.",
+      "Ces ramens ne sont pas délicieux.",
+      "Ces sushis n’étaient pas délicieux."
+    ]
+  },
+  {
+    "id": "PB10051",
+    "fr": "Cet hôtel était calme.",
+    "romaji": "Ano hoteru wa shizuka deshita.",
+    "kana": "あの ホテルは しずか でした。",
+    "kanji": "あのホテルは静かでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Cet hôtel n’était pas calme.",
+      "Cet hôtel est calme.",
+      "Cet hôtel était animé."
+    ]
+  },
+  {
+    "id": "PB10052",
+    "fr": "Naruto était en forme.",
+    "romaji": "Naruto wa genki deshita.",
+    "kana": "なるとは げんき でした。",
+    "kanji": "ナルトは元気でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Naruto n’était pas en forme.",
+      "Naruto est en forme.",
+      "Naruto était célèbre."
+    ]
+  },
+  {
+    "id": "PB10053",
+    "fr": "Ce sac était cher.",
+    "romaji": "Sono kaban wa takakatta desu.",
+    "kana": "その かばんは たかかった です。",
+    "kanji": "その鞄は高かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ce sac n’était pas cher.",
+      "Ce sac était bon marché.",
+      "Ce sac est cher."
+    ]
+  },
+  {
+    "id": "PB10054",
+    "fr": "Cette ville n’était pas animée.",
+    "romaji": "Kono machi wa nigiyaka ja nakatta desu.",
+    "kana": "この まちは にぎやか じゃなかった です。",
+    "kanji": "この町は賑やかじゃなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Cette ville était animée.",
+      "Cette ville n’est pas animée.",
+      "Cette ville n’était pas calme."
+    ]
+  },
+  {
+    "id": "PB10055",
+    "fr": "Le film était bien.",
+    "romaji": "Eiga wa yokatta desu.",
+    "kana": "えいがは よかった です。",
+    "kanji": "映画は良かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le film n’était pas bien.",
+      "Le film est bien.",
+      "Le film était long."
+    ]
+  },
+  {
+    "id": "PB10056",
+    "fr": "Cette personne n’était pas gentille.",
+    "romaji": "Ano hito wa shinsetsu ja nakatta desu.",
+    "kana": "あの ひとは しんせつ じゃなかった です。",
+    "kanji": "あの人は親切じゃなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Cette personne était gentille.",
+      "Cette personne n’est pas gentille.",
+      "Cette personne n’était pas célèbre."
+    ]
+  },
+  {
+    "id": "PB10057",
+    "fr": "Le café était chaud.",
+    "romaji": "Koohii wa atsukatta desu.",
+    "kana": "コーヒーは あつかった です。",
+    "kanji": "コーヒーは熱かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le café n’était pas chaud.",
+      "Le café est chaud.",
+      "Le café était sucré."
+    ]
+  },
+  {
+    "id": "PB10058",
+    "fr": "Kyoto était beau.",
+    "romaji": "Kyouto wa kirei deshita.",
+    "kana": "きょうとは きれい でした。",
+    "kanji": "京都は綺麗でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Kyoto n’était pas beau.",
+      "Kyoto est beau.",
+      "Kyoto était animé."
+    ]
+  },
+  {
+    "id": "PB10059",
+    "fr": "Les devoirs n’étaient pas faciles.",
+    "romaji": "Shukudai wa kantan ja nakatta desu.",
+    "kana": "しゅくだいは かんたん じゃなかった です。",
+    "kanji": "宿題は簡単じゃなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Les devoirs étaient faciles.",
+      "Les devoirs ne sont pas faciles.",
+      "Les devoirs n’étaient pas longs."
+    ]
+  },
+  {
+    "id": "PB10060",
+    "fr": "La chambre était petite.",
+    "romaji": "Heya wa chiisakatta desu.",
+    "kana": "へやは ちいさかった です。",
+    "kanji": "部屋は小さかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "La chambre n’était pas petite.",
+      "La chambre est petite.",
+      "La chambre était grande."
+    ]
+  },
+  {
+    "id": "PB10061",
+    "fr": "Ce ramen n’était pas mauvais.",
+    "romaji": "Kono raamen wa warukunakatta desu.",
+    "kana": "この ラーメンは わるくなかった です。",
+    "kanji": "このラーメンは悪くなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ce ramen était mauvais.",
+      "Ce ramen n’est pas mauvais.",
+      "Ce sushi n’était pas mauvais."
+    ]
+  },
+  {
+    "id": "PB10062",
+    "fr": "Le film n’était pas ennuyeux.",
+    "romaji": "Eiga wa tsumaranakunakatta desu.",
+    "kana": "えいがは つまらなくなかった です。",
+    "kanji": "映画はつまらなくなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le film était ennuyeux.",
+      "Le film n’est pas ennuyeux.",
+      "Le livre n’était pas ennuyeux."
+    ]
+  },
+  {
+    "id": "PB10063",
+    "fr": "Le train était rapide.",
+    "romaji": "Densha wa hayakatta desu.",
+    "kana": "でんしゃは はやかった です。",
+    "kanji": "電車は速かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le train n’était pas rapide.",
+      "Le train est rapide.",
+      "Le train était grand."
+    ]
+  },
+  {
+    "id": "PB10064",
+    "fr": "Hier, j’étais malade.",
+    "romaji": "Kinou wa byouki deshita.",
+    "kana": "きのうは びょうき でした。",
+    "kanji": "昨日は病気でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Hier, je n’étais pas malade.",
+      "Hier, j’étais en forme.",
+      "Hier, j’étais libre."
+    ]
+  },
+  {
+    "id": "PB10065",
+    "fr": "Hier, je n’étais pas disponible.",
+    "romaji": "Kinou wa hima ja nakatta desu.",
+    "kana": "きのうは ひま じゃなかった です。",
+    "kanji": "昨日は暇じゃなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Hier, j’étais disponible.",
+      "Aujourd’hui, je ne suis pas disponible.",
+      "Hier, je n’étais pas malade."
+    ]
+  },
+  {
+    "id": "PB10066",
+    "fr": "C’était important.",
+    "romaji": "Taisetsu deshita.",
+    "kana": "たいせつ でした。",
+    "kanji": "大切でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ce n’était pas important.",
+      "C’est important.",
+      "C’était pratique."
+    ]
+  },
+  {
+    "id": "PB10067",
+    "fr": "Je n’étais pas en forme.",
+    "romaji": "Genki ja arimasen deshita.",
+    "kana": "げんき じゃ ありませんでした。",
+    "kanji": "元気じゃありませんでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’étais en forme.",
+      "Je ne suis pas en forme.",
+      "Je n’étais pas malade."
+    ]
+  },
+  {
+    "id": "PB10068",
+    "fr": "Avez-vous une réservation ?",
+    "romaji": "Yoyaku ga arimasu ka.",
+    "kana": "よやくが ありますか。",
+    "kanji": "予約がありますか。",
+    "course": 10,
+    "wrongAnswers": [
+      "Aviez-vous une réservation ?",
+      "Vous n’avez pas de réservation ?",
+      "Avez-vous une chambre ?"
+    ]
+  },
+  {
+    "id": "PB10069",
+    "fr": "Cette ville était calme.",
+    "romaji": "Kono machi wa shizuka deshita.",
+    "kana": "この まちは しずか でした。",
+    "kanji": "この町は静かでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Cette ville n’était pas calme.",
+      "Cette ville est calme.",
+      "Cette ville était animée."
+    ]
+  },
+  {
+    "id": "PB10070",
+    "fr": "Sakura était en forme.",
+    "romaji": "Sakura wa genki deshita.",
+    "kana": "さくらは げんき でした。",
+    "kanji": "サクラは元気でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Sakura n’était pas en forme.",
+      "Sakura est en forme.",
+      "Sakura était célèbre."
+    ]
+  },
+  {
+    "id": "PB10071",
+    "fr": "Cette personne était gentille.",
+    "romaji": "Ano hito wa shinsetsu deshita.",
+    "kana": "あの ひとは しんせつ でした。",
+    "kanji": "あの人は親切でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Cette personne n’était pas gentille.",
+      "Cette personne est gentille.",
+      "Cette personne était célèbre."
+    ]
+  },
+  {
+    "id": "PB10072",
+    "fr": "Bakugo était célèbre.",
+    "romaji": "Bakugoo wa yuumei deshita.",
+    "kana": "バクゴーは ゆうめい でした。",
+    "kanji": "バクゴーは有名でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Bakugo n’était pas célèbre.",
+      "Bakugo est célèbre.",
+      "Deku était célèbre."
+    ]
+  },
+  {
+    "id": "PB10073",
+    "fr": "Cette chambre n’était pas calme.",
+    "romaji": "Kono heya wa shizuka ja nakatta desu.",
+    "kana": "この へやは しずか じゃなかった です。",
+    "kanji": "この部屋は静かじゃなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Cette chambre était calme.",
+      "Cette chambre n’est pas calme.",
+      "Cette chambre n’était pas propre."
+    ]
+  },
+  {
+    "id": "PB10074",
+    "fr": "Deku n’était pas célèbre.",
+    "romaji": "Deku wa yuumei ja nakatta desu.",
+    "kana": "デクは ゆうめい じゃなかった です。",
+    "kanji": "デクは有名じゃなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Deku était célèbre.",
+      "Deku n’est pas célèbre.",
+      "Bakugo n’était pas célèbre."
+    ]
+  },
+  {
+    "id": "PB10075",
+    "fr": "Je n’aimais pas ce film.",
+    "romaji": "Sono eiga wa suki ja nakatta desu.",
+    "kana": "その えいがは すき じゃなかった です。",
+    "kanji": "その映画は好きじゃなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’aimais ce film.",
+      "Je n’aime pas ce film.",
+      "Je n’aimais pas ce livre."
+    ]
+  },
+  {
+    "id": "PB10076",
+    "fr": "Le travail n’était pas pénible.",
+    "romaji": "Shigoto wa taihen ja arimasen deshita.",
+    "kana": "しごとは たいへん じゃ ありませんでした。",
+    "kanji": "仕事は大変じゃありませんでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le travail était pénible.",
+      "Le travail n’est pas pénible.",
+      "Les devoirs n’étaient pas pénibles."
+    ]
+  },
+  {
+    "id": "PB10077",
+    "fr": "Gon était en forme.",
+    "romaji": "Gon wa genki datta.",
+    "kana": "ゴンは げんき だった。",
+    "kanji": "ゴンは元気だった。",
+    "course": 10,
+    "wrongAnswers": [
+      "Gon n’était pas en forme.",
+      "Gon est en forme.",
+      "Gon était célèbre."
+    ]
+  },
+  {
+    "id": "PB10078",
+    "fr": "Le professeur de Kakashi était sérieux.",
+    "romaji": "Kakashi no sensei wa majime deshita.",
+    "kana": "カカシの せんせいは まじめ でした。",
+    "kanji": "カカシの先生は真面目でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le professeur de Kakashi n’était pas sérieux.",
+      "Le professeur de Naruto était sérieux.",
+      "Le professeur de Kakashi est sérieux."
+    ]
+  },
+  {
+    "id": "PB10079",
+    "fr": "Le train de Kyoto était rapide.",
+    "romaji": "Kyouto no densha wa hayakatta desu.",
+    "kana": "きょうとの でんしゃは はやかった です。",
+    "kanji": "京都の電車は速かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le train de Kyoto n’était pas rapide.",
+      "Le train de Tokyo était rapide.",
+      "Le train de Kyoto est rapide."
+    ]
+  },
+  {
+    "id": "PB10080",
+    "fr": "Le test de japonais était un test facile.",
+    "romaji": "Nihongo no tesuto wa kantan na tesuto deshita.",
+    "kana": "にほんごの テストは かんたんな テスト でした。",
+    "kanji": "日本語のテストは簡単なテストでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le test de japonais était un test difficile.",
+      "Le test de japonais n’était pas un test facile.",
+      "Le test de japonais est un test facile."
+    ]
+  },
+  {
+    "id": "PB10081",
+    "fr": "Gon était gentil.",
+    "romaji": "Gon wa yasashikatta desu.",
+    "kana": "ゴンは やさしかった です。",
+    "kanji": "ゴンは優しかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Gon n’était pas gentil.",
+      "Gon est gentil.",
+      "Gon était fort."
+    ]
+  },
+  {
+    "id": "PB10082",
+    "fr": "Je détestais les légumes verts.",
+    "romaji": "Midori no yasai ga kirai deshita.",
+    "kana": "みどりの やさいが きらい でした。",
+    "kanji": "緑の野菜が嫌いでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’adorais les légumes verts.",
+      "Je déteste les légumes verts.",
+      "Je détestais les légumes rouges."
+    ]
+  },
+  {
+    "id": "PB10083",
+    "fr": "Les ramens du restaurant à gauche de la gare étaient bons.",
+    "romaji": "Eki no hidari no resutoran no raamen wa oishikatta desu.",
+    "kana": "えきの ひだりの レストランの ラーメンは おいしかった です。",
+    "kanji": "駅の左のレストランのラーメンは美味しかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Les ramens du restaurant à droite de la gare étaient bons.",
+      "Les ramens du restaurant à gauche de la gare n’étaient pas bons.",
+      "Les ramens du restaurant à gauche de la gare sont bons."
+    ]
+  },
+  {
+    "id": "PB10084",
+    "fr": "Ce livre pas cher était pratique.",
+    "romaji": "Kono takakunai hon wa benri deshita.",
+    "kana": "この たかくない ほんは べんり でした。",
+    "kanji": "この高くない本は便利でした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Ce livre cher était pratique.",
+      "Ce livre pas cher n’était pas pratique.",
+      "Ce livre pas cher est pratique."
+    ]
+  },
+  {
+    "id": "PB10085",
+    "fr": "Tu as réservé un hôtel à la campagne.",
+    "romaji": "Anata wa inaka no hoteru o yoyaku shimashita.",
+    "kana": "あなたは いなかの ホテルを よやくしました。",
+    "kanji": "あなたは田舎のホテルを予約しました。",
+    "course": 10,
+    "wrongAnswers": [
+      "Tu as réservé un hôtel à Tokyo.",
+      "Tu n’as pas réservé d’hôtel à la campagne.",
+      "Tu réserves un hôtel à la campagne."
+    ]
+  },
+  {
+    "id": "PB10086",
+    "fr": "La chambre était très bon marché.",
+    "romaji": "Heya wa totemo yasukatta desu.",
+    "kana": "へやは とても やすかった です。",
+    "kanji": "部屋はとても安かったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "La chambre était très chère.",
+      "La chambre est très bon marché.",
+      "La chambre était très grande."
+    ]
+  },
+  {
+    "id": "PB10087",
+    "fr": "Le professeur de Naruto n’était pas un professeur sérieux.",
+    "romaji": "Naruto no sensei wa majime na sensei ja nakatta.",
+    "kana": "なるとの せんせいは まじめな せんせい じゃなかった。",
+    "kanji": "ナルトの先生は真面目な先生じゃなかった。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le professeur de Naruto était un professeur sérieux.",
+      "Le professeur de Naruto n’est pas un professeur sérieux.",
+      "Le professeur de Kakashi n’était pas un professeur sérieux."
+    ]
+  },
+  {
+    "id": "PB10088",
+    "fr": "Le lit n’était pas chaud.",
+    "romaji": "Beddo wa atatakakunakatta.",
+    "kana": "ベッドは あたたかくなかった。",
+    "kanji": "ベッドは暖かくなかった。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le lit était chaud.",
+      "Le lit n’est pas chaud.",
+      "Le lit n’était pas grand."
+    ]
+  },
+  {
+    "id": "PB10089",
+    "fr": "Elle n’aimait pas les beaux garçons.",
+    "romaji": "Kanojo wa ikemen ga suki ja nakatta.",
+    "kana": "かのじょは イケメンが すき じゃなかった。",
+    "kanji": "彼女はイケメンが好きじゃなかった。",
+    "course": 10,
+    "wrongAnswers": [
+      "Elle aimait les beaux garçons.",
+      "Elle n’aime pas les beaux garçons.",
+      "Il n’aimait pas les beaux garçons."
+    ]
+  },
+  {
+    "id": "PB10090",
+    "fr": "Le sac de Deku n’était pas lourd.",
+    "romaji": "Deku no kaban wa omokunakatta.",
+    "kana": "デクの かばんは おもくなかった。",
+    "kanji": "デクの鞄は重くなかった。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le sac de Deku était lourd.",
+      "Le sac de Bakugo n’était pas lourd.",
+      "Le sac de Deku n’est pas lourd."
+    ]
+  },
+  {
+    "id": "PB10091",
+    "fr": "Le train rouge n’était pas propre.",
+    "romaji": "Akai densha wa kirei ja arimasen deshita.",
+    "kana": "あかい でんしゃは きれい じゃ ありませんでした。",
+    "kanji": "赤い電車は綺麗じゃありませんでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le train rouge était propre.",
+      "Le train bleu n’était pas propre.",
+      "Le train rouge n’est pas propre."
+    ]
+  },
+  {
+    "id": "PB10092",
+    "fr": "Le voyage de Nezuko n’était pas bien.",
+    "romaji": "Nezuko no ryokou wa yokunakatta desu.",
+    "kana": "ネズコの りょこうは よくなかった です。",
+    "kanji": "ネズコの旅行は良くなかったです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le voyage de Nezuko était bien.",
+      "Le voyage de Nezuko n’est pas bien.",
+      "Le voyage de Sakura n’était pas bien."
+    ]
+  },
+  {
+    "id": "PB10093",
+    "fr": "Naruto est fort parce qu’il s’entraîne.",
+    "romaji": "Naruto wa renshuu shimasu kara, tsuyoi desu.",
+    "kana": "なるとは れんしゅうしますから、つよい です。",
+    "kanji": "ナルトは練習しますから、強いです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Naruto s’entraîne parce qu’il est fort.",
+      "Naruto est fort mais il ne s’entraîne pas.",
+      "Naruto est fort parce qu’il mange beaucoup."
+    ]
+  },
+  {
+    "id": "PB10094",
+    "fr": "Asta est jeune mais doué.",
+    "romaji": "Asuta wa wakai desu kedo, jouzu desu.",
+    "kana": "アスタは わかい ですけど、じょうず です。",
+    "kanji": "アスタは若いですけど、上手です。",
+    "course": 10,
+    "wrongAnswers": [
+      "Asta est jeune parce qu’il est doué.",
+      "Asta est jeune et pas doué.",
+      "Asta n’est pas jeune mais il est doué."
+    ]
+  },
+  {
+    "id": "PB10095",
+    "fr": "Comme je n’ai pas d’argent, je n’achète pas de nouveau manga.",
+    "romaji": "Okane ga arimasen kara, atarashii manga o kaimasen.",
+    "kana": "おかねが ありませんから、あたらしい まんがを かいません。",
+    "kanji": "お金がありませんから、新しい漫画を買いません。",
+    "course": 10,
+    "wrongAnswers": [
+      "Comme j’ai de l’argent, j’achète un nouveau manga.",
+      "Comme je n’ai pas d’argent, je ne lis pas de nouveau manga.",
+      "Je n’ai pas d’argent mais j’achète un nouveau manga."
+    ]
+  },
+  {
+    "id": "PB10096",
+    "fr": "Je parle japonais mais je ne le lis pas.",
+    "romaji": "Nihongo o hanashimasu kedo, yomimasen.",
+    "kana": "にほんごを はなしますけど、よみません。",
+    "kanji": "日本語を話しますけど、読みません。",
+    "course": 10,
+    "wrongAnswers": [
+      "Je lis le japonais mais je ne le parle pas.",
+      "Je parle japonais et je le lis.",
+      "Je parle japonais parce que je le lis."
+    ]
+  },
+  {
+    "id": "PB10097",
+    "fr": "Nous sommes venus ici parce que c’est un bel endroit.",
+    "romaji": "Kirei na tokoro desu kara, watashitachi wa koko ni kimashita.",
+    "kana": "きれいな ところ ですから、わたしたちは ここに きました。",
+    "kanji": "綺麗な所ですから、私たちはここに来ました。",
+    "course": 10,
+    "wrongAnswers": [
+      "Nous sommes venus ici mais ce n’est pas un bel endroit.",
+      "Nous sommes venus ici parce que c’est un endroit calme.",
+      "Nous venons ici parce que c’est un bel endroit."
+    ]
+  },
+  {
+    "id": "PB10098",
+    "fr": "Elle a mangé des sushis mais elle n’aime pas le poisson.",
+    "romaji": "Kanojo wa sushi o tabemashita kedo, sakana ga suki ja arimasen.",
+    "kana": "かのじょは すしを たべましたけど、さかなが すき じゃ ありません。",
+    "kanji": "彼女は寿司を食べましたけど、魚が好きじゃありません。",
+    "course": 10,
+    "wrongAnswers": [
+      "Elle a mangé des sushis parce qu’elle aime le poisson.",
+      "Elle n’a pas mangé de sushis parce qu’elle n’aime pas le poisson.",
+      "Elle a mangé des sushis mais elle n’aime pas la viande."
+    ]
+  },
+  {
+    "id": "PB10099",
+    "fr": "Il n’est pas au Japon parce qu’il n’est pas monté dans l’avion.",
+    "romaji": "Kare wa hikouki ni norimasen deshita kara, Nihon ni imasen.",
+    "kana": "かれは ひこうきに のりませんでしたから、にほんに いません。",
+    "kanji": "彼は飛行機に乗りませんでしたから、日本にいません。",
+    "course": 10,
+    "wrongAnswers": [
+      "Il est au Japon parce qu’il est monté dans l’avion.",
+      "Il n’est pas au Japon parce qu’il n’est pas monté dans le train.",
+      "Il n’est pas monté dans l’avion parce qu’il n’est pas au Japon."
+    ]
+  },
+  {
+    "id": "PB10100",
+    "fr": "Inosuke est bête mais il a battu un démon fort.",
+    "romaji": "Inosuke wa baka desu kedo, tsuyoi oni ni kachimashita.",
+    "kana": "いのすけは ばか ですけど、つよい おにに かちました。",
+    "kanji": "伊之助は馬鹿ですけど、強い鬼に勝ちました。",
+    "course": 10,
+    "wrongAnswers": [
+      "Inosuke est bête et il n’a pas battu le démon fort.",
+      "Inosuke est bête mais il a battu un démon faible.",
+      "Inosuke est bête parce qu’il a battu un démon fort."
+    ]
+  },
+  {
+    "id": "PB10101",
+    "fr": "Le sanctuaire n’est pas loin parce qu’il est derrière le konbini.",
+    "romaji": "Jinja wa konbini no ushiro ni arimasu kara, tookunai desu.",
+    "kana": "じんじゃは コンビニの うしろに ありますから、とおくない です。",
+    "kanji": "神社はコンビニの後ろにありますから、遠くないです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le sanctuaire est loin parce qu’il est derrière le konbini.",
+      "Le sanctuaire n’est pas loin parce qu’il est devant le konbini.",
+      "Le sanctuaire n’est pas loin mais il est derrière le konbini."
+    ]
+  },
+  {
+    "id": "PB10102",
+    "fr": "Aujourd’hui, j’avais école à 8 h 15, mais je ne me suis pas levé.",
+    "romaji": "Kyou hachi-ji juugo-fun ni gakkou ga arimashita kedo, okimasen deshita.",
+    "kana": "きょう はちじ じゅうごふんに がっこうが ありましたけど、おきませんでした。",
+    "kanji": "今日八時十五分に学校がありましたけど、起きませんでした。",
+    "course": 10,
+    "wrongAnswers": [
+      "Aujourd’hui, j’avais école à 8 h 15, et je me suis levé.",
+      "Aujourd’hui, j’avais école à 8 h 30, mais je ne me suis pas levé.",
+      "Aujourd’hui, je n’avais pas école à 8 h 15, mais je me suis levé."
+    ]
+  },
+  {
+    "id": "PB10103",
+    "fr": "Le film est long mais très intéressant.",
+    "romaji": "Eiga wa nagai desu kedo, totemo omoshiroi desu.",
+    "kana": "えいがは ながい ですけど、とても おもしろい です。",
+    "kanji": "映画は長いですけど、とても面白いです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le film est court mais très intéressant.",
+      "Le film est long et pas intéressant.",
+      "Le film est long parce qu’il est très intéressant."
+    ]
+  },
+  {
+    "id": "PB10104",
+    "fr": "J’ai étudié, mais j’ai tout oublié.",
+    "romaji": "Benkyou shimashita kedo, zenbu wasuremashita.",
+    "kana": "べんきょうしましたけど、ぜんぶ わすれました。",
+    "kanji": "勉強しましたけど、全部忘れました。",
+    "course": 10,
+    "wrongAnswers": [
+      "J’ai étudié, et je n’ai rien oublié.",
+      "Je n’ai pas étudié, donc j’ai tout oublié.",
+      "J’ai étudié parce que j’ai tout oublié."
+    ]
+  },
+  {
+    "id": "PB10105",
+    "fr": "Le japonais est difficile mais amusant.",
+    "romaji": "Nihongo wa muzukashii desu kedo, tanoshii desu.",
+    "kana": "にほんごは むずかしい ですけど、たのしい です。",
+    "kanji": "日本語は難しいですけど、楽しいです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Le japonais est facile mais amusant.",
+      "Le japonais est difficile et pas amusant.",
+      "Le japonais est amusant parce qu’il est difficile."
+    ]
+  },
+  {
+    "id": "PB10106",
+    "fr": "Luffy est bête mais fort.",
+    "romaji": "Rufi wa baka desu kedo, tsuyoi desu.",
+    "kana": "ルフィは ばか ですけど、つよい です。",
+    "kanji": "ルフィは馬鹿ですけど、強いです。",
+    "course": 10,
+    "wrongAnswers": [
+      "Luffy est bête et faible.",
+      "Luffy est fort parce qu’il est bête.",
+      "Luffy n’est pas bête mais il est fort."
+    ]
   }
 ];
  window.JAPONAIS_PHRASE_BANK = Object.freeze(phrases.map(p => Object.freeze({...p,wrongAnswers:Object.freeze(p.wrongAnswers)})));
- window.JAPONAIS_PHRASE_BANK_STATS = Object.freeze({total:phrases.length,perCourse:Object.freeze(Object.fromEntries([1,2,3,4,5,6,7,8,9].map(c=>[c,phrases.filter(p=>p.course===c).length])))});
+ window.JAPONAIS_PHRASE_BANK_STATS = Object.freeze({total:phrases.length,perCourse:Object.freeze(Object.fromEntries([1,2,3,4,5,6,7,8,9,10].map(c=>[c,phrases.filter(p=>p.course===c).length])))});
 })();
